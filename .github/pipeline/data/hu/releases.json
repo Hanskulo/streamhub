@@ -1,22 +1,8 @@
 {
-  "generated_at": "2026-11-27T18:55",
-  "week": "2026-11-27",
+  "generated_at": "2026-11-29T17:45",
+  "week": "2026-11-29",
   "by_provider": {
-    "netflix": [
-      {
-        "title": "Életem utolsó éve",
-        "media": "film",
-        "genres": [
-          "Vígjáték",
-          "Dráma",
-          "Romantikus"
-        ],
-        "overview": "Az egyedülálló negyvenes, Katakura Yui takarékos és óvatos életet él, és még a szerelmet és a házasságot is túl költségesnek tartja ahhoz, hogy belevágjon. Amikor egy ingyenes rákszűrésen kiderül, hogy már csak egy éve van hátra, a félelem helyett vá",
-        "date": "2026-11-05",
-        "poster": "https://images.justwatch.com/poster/354693227/s332/one-year-to-live-buy-a-man.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=%C3%89letem%20utols%C3%B3%20%C3%A9ve%20el%C5%91zetes"
-      }
-    ],
+    "netflix": [],
     "amazon-prime-video": [
       {
         "title": "Szerelem kerülőúton",
@@ -82,21 +68,7 @@
         "trailer": "https://www.youtube.com/results?search_query=Nocturne%20el%C5%91zetes"
       }
     ],
-    "disney-plus": [
-      {
-        "title": "Bécsi játék",
-        "media": "sorozat",
-        "genres": [
-          "Vígjáték",
-          "Dráma",
-          "Történelmi"
-        ],
-        "overview": "1814. Miközben Napóleon Elba szigetén száműzetésben várakozik, Európa uralkodói és vezetői Bécsbe gyűlnek, hogy döntsenek a háború sújtotta kontinens jövőjéről. A pezsgő, a szerelmi viszonyok és a hatalmi játszmák világában Wilhelmine von Sagan, a ravasz intrikus, királypárti arisztokrata és Metternich herceg szeretője végzetes találkozásba keveredik Amor Łaski báróval, a bonapartistával és hírhedt nőcsábásszal. Közben Talleyrand francia külügyminiszter egymás ellen próbálja kijátszani Ausztriát, Poroszországot, Oroszországot és Angliát, míg a cár és húga a porosz királlyal szövetkeznek. Amikor Seidl, egy jelentéktelen hivatalnok hamis levelet készít riválisa lejáratására, események láncolatát indítja el, amely minden szereplőt veszélyes döntések elé állít. Ki nyeri végül a szerencse, a szerelem és a hatalom nagy játszmáját?",
-        "date": "2026-11-18",
-        "poster": "https://images.justwatch.com/poster/356358071/s332/vienna-game.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=B%C3%A9csi%20j%C3%A1t%C3%A9k%20el%C5%91zetes"
-      }
-    ],
+    "disney-plus": [],
     "apple-tv-store": [
       {
         "title": "Into Black",
@@ -166,19 +138,7 @@
     ],
     "hbo-max": [],
     "mubi": [],
-    "bloodstream": [
-      {
-        "title": "Hollywoods",
-        "media": "film",
-        "genres": [
-          "Horror"
-        ],
-        "overview": "A naive ingenue follows her dream into the woods only to face Hollywood's worst nightmare, a failed actor.",
-        "date": "2026-12-01",
-        "poster": "https://images.justwatch.com/poster/357134788/s332/hollywoods.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Hollywoods%20el%C5%91zetes"
-      }
-    ],
+    "bloodstream": [],
     "kableone": [],
     "artiflix": [],
     "artify": [],
