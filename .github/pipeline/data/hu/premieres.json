@@ -1,225 +1,199 @@
 {
-  "generated_at": "2026-11-23T21:15",
-  "window": "2026-11-23 .. 2026-12-08",
+  "generated_at": "2026-11-30T22:27",
+  "window": "2026-11-30 .. 2026-12-15",
   "days": 15,
   "regions": {
     "europe": {
       "items": [
         {
-          "title": "Szerelem kerülőúton",
-          "media": "film",
-          "genres": [
-            "Vígjáték",
-            "Romantikus"
-          ],
-          "overview": "Két rivális könyvszerkesztő, Ryan Mitchell (Chris Briney) és Hannah Hendricks (Michelle Randolph) járatát törlik, így kénytelenek közösen kocsit bérelni, hogy eljussanak New Yorkba, ahol mindkettejüket olyan megállapodások várják, amelyek megmenthetik a karrierjüket. Az útjukat övező galibák és kisvárosi kitérők során az ünnepi hangulat átváltoztatja a versengésüket valami váratlanná.",
-          "date": "2026-11-23",
-          "poster": "https://images.justwatch.com/poster/356845971/s332/clashing-through-the-snow.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Szerelem%20ker%C3%BCl%C5%91%C3%BAton%20el%C5%91zetes"
-        },
-        {
-          "title": "Holy Wood Dust",
+          "title": "Unbroken in Fire",
           "media": "film",
           "genres": [
             "Dokumentum"
           ],
-          "overview": "Every winter, millions of fir trees are chopped down, admired, and thrown away. The film follows their journey above and below ground, from human rituals to the hidden life inside the trees. A story about trees that we celebrate by cutting them down.",
-          "date": "2026-11-23",
-          "poster": "https://images.justwatch.com/poster/354611633/s332/holy-wood-dust.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Holy%20Wood%20Dust%20el%C5%91zetes"
-        },
-        {
-          "title": "Eternity",
-          "media": "film",
-          "genres": [],
-          "overview": "",
-          "date": "2026-11-25",
-          "poster": "https://images.justwatch.com/poster/357331286/s332/eternity-2026.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Eternity%20el%C5%91zetes"
-        },
-        {
-          "title": "Menyemre ütök",
-          "media": "film",
-          "genres": [
-            "Vígjáték"
-          ],
-          "overview": "Focker-In-Law a nagysikerű vígjátéksorozat (Apádra ütök, Vejedre ütök, Utódomra ütök) negyedik része, amelyet John Hamburg ír és rendez, visszahozva az eredeti szereplőket (Stiller, De Niro, Danner, Polo, Wilson), és bővítve a csapatot Ariana Grande-dal, aki valószínűleg Greg fiának jegyesét alakítja. A film 2026. november 25-én kerül a mozikba, forgatása 2025 augusztusában kezdődik. A történet középpontjában a generációk közötti családi konfliktus áll majd, új humoros fordulatokkal.  (Csillag Lajos)",
-          "date": "2026-11-25",
-          "poster": "https://images.justwatch.com/poster/344777591/s332/meine-frau-unsere-schwiegertochter-und-ich.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Menyemre%20%C3%BCt%C3%B6k%20el%C5%91zetes"
-        },
-        {
-          "title": "Hexe: A varázslat birodalma",
-          "media": "film",
-          "genres": [
-            "Akció",
-            "Animáció",
-            "Vígjáték"
-          ],
-          "overview": "Egy lobbalékony és különc tinédzserlány, Billie felfedezi, hogy mágikus képességekkel bír. Ha szabadjára engedi e képességeket, azok kirántják őt a külvárosból és nem mindennapi, látványos utazást követően egészen egy boszorkányok által benépesített birodalomig repítik, ami a Hexe nevet viseli. Billie kénytelen roppant elővigyázatos anyukájával, Alice-szel együtt dolgozni azon, hogy családjuk rejtélyes múltját feltérképezzék, s amit kiderítenek, az egész boszorkányvilágot megváltoztathatja.",
-          "date": "2026-11-25",
-          "poster": "https://images.justwatch.com/poster/354786875/s332/hexed.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Hexe%3A%20A%20var%C3%A1zslat%20birodalma%20el%C5%91zetes"
-        },
-        {
-          "title": "A Few Days in the Sun",
-          "media": "film",
-          "genres": [
-            "Thriller"
-          ],
-          "overview": "A European couple's vacation abruptly ends when they're kidnapped in Mexico. A working-class Mexican family is compelled to imprison them, leading to an unexpected cultural clash.",
-          "date": "2026-11-25",
-          "poster": "https://images.justwatch.com/poster/357238013/s332/unos-dias-al-sol.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=A%20Few%20Days%20in%20the%20Sun%20el%C5%91zetes"
-        },
-        {
-          "title": "24 Türchen zu dir",
-          "media": "film",
-          "genres": [
-            "Vígjáték",
-            "Romantikus"
-          ],
-          "overview": "Liv just wants to break out of her daily routine for once and go on vacation with her husband Anton and son Basti. But even just before Christmas, Anton can’t make her wish come true. That’s because working at his father Franz’s mountain cabin keeps the whole family tied up around the clocks, 24/7—with no end in sight. And because Anton can’t even manage a small gesture like an Advent calendar, Liv takes a stand and moves in with her friend Sigi. It’s a message Anton understands: with a homemade Advent calendar, he tries to win Liv back—and hides something very special behind the first door.",
-          "date": "2026-11-25",
+          "overview": "What remains when war becomes everyday life? After more than 3 years of war, Darya returns to Kyiv to save her life's work - and meets 16-year-old Maja, who has learned to celebrate life in the midst of rockets, studies and activism.",
+          "date": "2026-12-01",
           "poster": null,
-          "trailer": "https://www.youtube.com/results?search_query=24%20T%C3%BCrchen%20zu%20dir%20el%C5%91zetes"
+          "trailer": "https://www.youtube.com/results?search_query=Unbroken%20in%20Fire%20el%C5%91zetes"
         },
         {
-          "title": "Tun und Lassen",
+          "title": "Behemoth!",
           "media": "film",
           "genres": [
-            "Dokumentum"
-          ],
-          "overview": "Einblick in eine Berliner Suchtklinik, in der Menschen zwischen 20 und 60 Jahren an ihrer Rückkehr in ein suchtfreies Leben arbeiten.",
-          "date": "2026-11-26",
-          "poster": null,
-          "trailer": "https://www.youtube.com/results?search_query=Tun%20und%20Lassen%20el%C5%91zetes"
-        }
-      ]
-    },
-    "hungary": {
-      "items": [
-        {
-          "title": "Szerelem kerülőúton",
-          "media": "film",
-          "genres": [
-            "Vígjáték",
-            "Romantikus"
-          ],
-          "overview": "Két rivális könyvszerkesztő, Ryan Mitchell (Chris Briney) és Hannah Hendricks (Michelle Randolph) járatát törlik, így kénytelenek közösen kocsit bérelni, hogy eljussanak New Yorkba, ahol mindkettejüket olyan megállapodások várják, amelyek megmenthetik a karrierjüket. Az útjukat övező galibák és kisvárosi kitérők során az ünnepi hangulat átváltoztatja a versengésüket valami váratlanná.",
-          "date": "2026-11-23",
-          "poster": "https://images.justwatch.com/poster/356845971/s332/szerelem-kerulouton.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Szerelem%20ker%C3%BCl%C5%91%C3%BAton%20el%C5%91zetes"
-        },
-        {
-          "title": "Santaphobia",
-          "media": "film",
-          "genres": [
-            "Horror"
-          ],
-          "overview": "In 2019, the morbid, mangled bodies of filmmaker Emma Thomas (Lizzie Aaryn-Stanton) and her girlfriend Lauren White (Katie Martin) are discovered in the woods following a night at the notorious ‘Satan’s Grotto’ – a festive attraction that was home to a horrific holiday massacre in the early 1980s.  A paranormal researcher (Emily Booth) presents the recovered recordings, narrating the footage as the two girls, and Emma’s father (Cory Peterson), embark on their perilous journey through the grisly grotto. At first all seems swell as they wander through the wicked winter wonderland, but when a mysterious figure appears on screen and her father disappears, Emma’s skepticism turns to obsession. Desperate to uncover the truth, Emma’s reality unravels as she discovers she’s trapped in an endless Christmas Day loop, where madness and violence are inescapable.",
-          "date": "2026-11-30",
-          "poster": "https://images.justwatch.com/poster/357272446/s332/santaphobia.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Santaphobia%20el%C5%91zetes"
-        }
-      ]
-    },
-    "usa": {
-      "items": [
-        {
-          "title": "The Lord of the Rings: The Rings of Power – Forging the One Ring",
-          "media": "film",
-          "genres": [
-            "Akció",
             "Dráma",
-            "Fantasy"
+            "Zene"
           ],
-          "overview": "As Middle-earth's fate hangs in the balance, Sauron reaches the height of his power in his quest for the One Ring.",
-          "date": "2026-11-23",
-          "poster": "https://images.justwatch.com/poster/357346615/s332/the-lord-of-the-rings-the-rings-of-power-forging-the-one-ring.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=The%20Lord%20of%20the%20Rings%3A%20The%20Rings%20of%20Power%20%E2%80%93%20Forging%20the%20One%20Ring%20el%C5%91zetes"
+          "overview": "A tehetséges csellista, Alex Serian húsz év távollét után tér vissza szülővárosába, Los Angelesbe. Életét a zene egy mindent magával ragadó, szüntelenül áradó folyamként szelte át mindig is, és most olyan kalandok felé sodorja, amik örökre megváltoztatják őt.",
+          "date": "2026-12-02",
+          "poster": "https://images.justwatch.com/poster/354779690/s332/behemoth-2026.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Behemoth%21%20el%C5%91zetes"
         },
         {
-          "title": "Szerelem kerülőúton",
-          "media": "film",
-          "genres": [
-            "Vígjáték",
-            "Romantikus"
-          ],
-          "overview": "Két rivális könyvszerkesztő, Ryan Mitchell (Chris Briney) és Hannah Hendricks (Michelle Randolph) járatát törlik, így kénytelenek közösen kocsit bérelni, hogy eljussanak New Yorkba, ahol mindkettejüket olyan megállapodások várják, amelyek megmenthetik a karrierjüket. Az útjukat övező galibák és kisvárosi kitérők során az ünnepi hangulat átváltoztatja a versengésüket valami váratlanná.",
-          "date": "2026-11-23",
-          "poster": "https://images.justwatch.com/poster/356845971/s332/clashing-through-the-snow.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Szerelem%20ker%C3%BCl%C5%91%C3%BAton%20el%C5%91zetes"
-        },
-        {
-          "title": "Nate Bargatze: Good for Nathan",
-          "media": "film",
-          "genres": [
-            "Vígjáték"
-          ],
-          "overview": "Nate Bargatze brings his dry wit and deadpan charm to overzealous parking sensors, the walking politics of marriage and an unhinged family group chat.",
-          "date": "2026-11-24",
-          "poster": "https://images.justwatch.com/poster/356938960/s332/nate-bargatze-good-for-nathan.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Nate%20Bargatze%3A%20Good%20for%20Nathan%20el%C5%91zetes"
-        },
-        {
-          "title": "Menyemre ütök",
-          "media": "film",
-          "genres": [
-            "Vígjáték"
-          ],
-          "overview": "Focker-In-Law a nagysikerű vígjátéksorozat (Apádra ütök, Vejedre ütök, Utódomra ütök) negyedik része, amelyet John Hamburg ír és rendez, visszahozva az eredeti szereplőket (Stiller, De Niro, Danner, Polo, Wilson), és bővítve a csapatot Ariana Grande-dal, aki valószínűleg Greg fiának jegyesét alakítja. A film 2026. november 25-én kerül a mozikba, forgatása 2025 augusztusában kezdődik. A történet középpontjában a generációk közötti családi konfliktus áll majd, új humoros fordulatokkal.  (Csillag Lajos)",
-          "date": "2026-11-25",
-          "poster": "https://images.justwatch.com/poster/344777591/s332/focker-in-law.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Menyemre%20%C3%BCt%C3%B6k%20el%C5%91zetes"
-        },
-        {
-          "title": "Brute 1986",
-          "media": "film",
-          "genres": [
-            "Horror"
-          ],
-          "overview": "Leather Kobra, a glam metal band, film a music video in an abandoned Western town. Unfortunately the ultra violent Birdy family lives nearby and their paths cross in an onslaught of brutal bloodshed.",
-          "date": "2026-11-26",
-          "poster": "https://images.justwatch.com/poster/355186489/s332/brute-1986.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Brute%201986%20el%C5%91zetes"
-        },
-        {
-          "title": "Dasher",
-          "media": "film",
-          "genres": [
-            "Akció",
-            "Animáció",
-            "Vígjáték"
-          ],
-          "overview": "Dasher is a 2026 Disney Jr. holiday special that tells the origin story of Santa's reindeer, focusing on a brave little doe named Dasher who escapes a traveling circus, helps Santa's sleigh, and eventually joins his team of reindeer.",
-          "date": "2026-11-27",
-          "poster": "https://images.justwatch.com/poster/356617721/s332/dasher-2026.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Dasher%20el%C5%91zetes"
-        },
-        {
-          "title": "Sarathi",
+          "title": "Der größte Wunsch",
           "media": "film",
           "genres": [
             "Dráma"
           ],
-          "overview": "A young man torn between his own dreams and his duty to his ailing mother must confront what it truly means to love, sacrifice, and let go.",
-          "date": "2026-11-27",
+          "overview": "",
+          "date": "2026-12-02",
           "poster": null,
-          "trailer": "https://www.youtube.com/results?search_query=Sarathi%20el%C5%91zetes"
+          "trailer": "https://www.youtube.com/results?search_query=Der%20gr%C3%B6%C3%9Fte%20Wunsch%20el%C5%91zetes"
         },
         {
-          "title": "Ben'imana",
+          "title": "Music is a frame",
           "media": "film",
           "genres": [
-            "Dráma",
-            "Történelmi",
+            "Dokumentum"
+          ],
+          "overview": "Ein Film über die Kunst des Zuhörens – und über einen Komponisten, der die Bühne des Musiktheaters radikal neu denkt. Der Trommler Manos Tsangaris entschied sich als Student für eine neue Art des Aktivismus: er wurde Komponist. In MUSIC IS A FRAME begleitet Barbara Lubich den Komponisten Manos Tsangaris an besondere Orte zwischen Wald, Opernhaus und U-Bahn-Station. Entstanden ist ein sensibles Porträt über Klang, Wahrnehmung und die kleinen Momente der Verwandlung.",
+          "date": "2026-12-03",
+          "poster": "https://images.justwatch.com/poster/356330649/s332/music-is-a-frame.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Music%20is%20a%20frame%20el%C5%91zetes"
+        },
+        {
+          "title": "Unholy Night",
+          "media": "film",
+          "genres": [
+            "Vígjáték",
+            "Horror"
+          ],
+          "overview": "The film centers on Gino, whose traditional Italian family Christmas Eve celebration descends into chaos when his deceased grandmother returns from the dead and embarks on a killing spree.  As more dead relatives begin appearing throughout the neighborhood, Gino must find a way to eliminate the holiday revenants and make it through the family gathering alive.",
+          "date": "2026-12-03",
+          "poster": "https://images.justwatch.com/poster/356794493/s332/unholy-night-2026.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Unholy%20Night%20el%C5%91zetes"
+        },
+        {
+          "title": "Fraggle Rock: Ünnepi ajándék",
+          "media": "film",
+          "genres": [
+            "Vígjáték",
+            "Családi",
+            "Zene"
+          ],
+          "overview": "Fraggle Rockban ünnepi időszak van, és Wembley alig várja, hogy az „Áhítat Kapitány” szerepében vidámságot teremtsen. Amikor azonban az ünnepi hangulat kezd elhalványulni, Wembley elindul, hogy kiderítse, mi is teszi igazán különlegessé ezt az időszakot.",
+          "date": "2026-12-03",
+          "poster": "https://images.justwatch.com/poster/356889291/s332/fraggle-rock-a-holiday-gift.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Fraggle%20Rock%3A%20%C3%9Cnnepi%20aj%C3%A1nd%C3%A9k%20el%C5%91zetes"
+        },
+        {
+          "title": "Landkrimi: Steirerbiest",
+          "media": "film",
+          "genres": [
+            "Krimi"
+          ],
+          "overview": "When a young man crashes his car with a stab wound, Chief Inspector Sascha Bergmann and Lena Herzog join forces to investigate. Their inquiries lead them to a house party at the home of the wealthy Fechter family, where siblings Antonia and Simon were celebrating in their parents' absence.",
+          "date": "2026-12-03",
+          "poster": null,
+          "trailer": "https://www.youtube.com/results?search_query=Landkrimi%3A%20Steirerbiest%20el%C5%91zetes"
+        },
+        {
+          "title": "Between 2 Families",
+          "media": "film",
+          "genres": [
+            "Vígjáték"
+          ],
+          "overview": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
+          "date": "2026-12-03",
+          "poster": "https://images.justwatch.com/poster/355188997/s332/between-2-families.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Between%202%20Families%20el%C5%91zetes"
+        }
+      ]
+    },
+    "hungary": {
+      "items": []
+    },
+    "usa": {
+      "items": [
+        {
+          "title": "The Renaissance of Oddity Todd",
+          "media": "film",
+          "genres": [
+            "Fantasy",
             "Sci-Fi"
           ],
-          "overview": "Rwanda, 2012. The country is emerging from an era of silence after the 1994 Tutsi genocide, and people's courts are being set up with the aim of bringing justice and reconciliation. Veneranda, a survivor, is convinced of the need for these trials. Despite pressures, she organises discussion sessions between victims and the families of the executioners. Therapy for some, an act of betrayal for others, these testimonial sessions revive and reveal the traumas that each of them try to overcome, in their own way. The wounds of Veneranda's past are exposed again when she learns of her daughter's unexpected pregnancy and the identity of the father. Veneranda has to face her own contradictions and the dark parts of her past.",
-          "date": "2026-11-27",
-          "poster": "https://images.justwatch.com/poster/357574664/s332/benimana.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Ben%27imana%20el%C5%91zetes"
+          "overview": "In a world ruled by the authoritarian World Collective, the secretive Sonus master the power of vibration. When a deeper evil emerges, only a Sonus with a cryptic past can save humanity from a dark reckoning.",
+          "date": "2026-12-01",
+          "poster": "https://images.justwatch.com/poster/354752021/s332/the-renaissance-of-oddity-todd.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=The%20Renaissance%20of%20Oddity%20Todd%20el%C5%91zetes"
+        },
+        {
+          "title": "Ari",
+          "media": "film",
+          "genres": [
+            "Dráma"
+          ],
+          "overview": "Right in the middle of a school inspector’s visit, Ari, a 27-year-old student teacher, collapses. Angry with him for being a failure, his father kicks him out of the house. Emotionally raw, and alone in the city, Ari reluctantly forces himself to rekindle his relationships with old friends. As his memories of the previous months successively ebb and flow, Ari discovers that other people aren’t doing as well as he imagined, and that perhaps he has been sleepwalking through his own life.",
+          "date": "2026-12-02",
+          "poster": "https://images.justwatch.com/poster/354771265/s332/ari.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Ari%20el%C5%91zetes"
+        },
+        {
+          "title": "Unholy Night",
+          "media": "film",
+          "genres": [
+            "Vígjáték",
+            "Horror"
+          ],
+          "overview": "The film centers on Gino, whose traditional Italian family Christmas Eve celebration descends into chaos when his deceased grandmother returns from the dead and embarks on a killing spree.  As more dead relatives begin appearing throughout the neighborhood, Gino must find a way to eliminate the holiday revenants and make it through the family gathering alive.",
+          "date": "2026-12-03",
+          "poster": "https://images.justwatch.com/poster/356794493/s332/unholy-night-2026.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Unholy%20Night%20el%C5%91zetes"
+        },
+        {
+          "title": "Fraggle Rock: Ünnepi ajándék",
+          "media": "film",
+          "genres": [
+            "Vígjáték",
+            "Családi",
+            "Zene"
+          ],
+          "overview": "Fraggle Rockban ünnepi időszak van, és Wembley alig várja, hogy az „Áhítat Kapitány” szerepében vidámságot teremtsen. Amikor azonban az ünnepi hangulat kezd elhalványulni, Wembley elindul, hogy kiderítse, mi is teszi igazán különlegessé ezt az időszakot.",
+          "date": "2026-12-03",
+          "poster": "https://images.justwatch.com/poster/356889291/s332/fraggle-rock-a-holiday-gift.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Fraggle%20Rock%3A%20%C3%9Cnnepi%20aj%C3%A1nd%C3%A9k%20el%C5%91zetes"
+        },
+        {
+          "title": "TPC Best of the Year 2026",
+          "media": "film",
+          "genres": [],
+          "overview": "Here are the best picks of pet videos that left you in splits in 2026.",
+          "date": "2026-12-05",
+          "poster": "https://images.justwatch.com/poster/357756850/s332/tpc-best-of-the-year-2026.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=TPC%20Best%20of%20the%20Year%202026%20el%C5%91zetes"
+        },
+        {
+          "title": "The Toymaker's Christmas Romance",
+          "media": "film",
+          "genres": [
+            "Romantikus"
+          ],
+          "overview": "",
+          "date": "2026-12-05",
+          "poster": null,
+          "trailer": "https://www.youtube.com/results?search_query=The%20Toymaker%27s%20Christmas%20Romance%20el%C5%91zetes"
+        },
+        {
+          "title": "André Rieu's 2026 Christmas Concert: Let It Snow",
+          "media": "film",
+          "genres": [
+            "Zene"
+          ],
+          "overview": "Andre Rieu's annual concert celebrating the magic of Christmas.",
+          "date": "2026-12-05",
+          "poster": "https://images.justwatch.com/poster/354989356/s332/andre-rieus-2026-christmas-concert-let-it-snow.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Andr%C3%A9%20Rieu%27s%202026%20Christmas%20Concert%3A%20Let%20It%20Snow%20el%C5%91zetes"
+        },
+        {
+          "title": "Yes, Santa",
+          "media": "film",
+          "genres": [
+            "Vígjáték",
+            "Romantikus"
+          ],
+          "overview": "When stressed-out single mom Dorothy falls under a magical holiday curse that forces her to say “yes” to every Christmas request, she’s thrown into a whirlwind of festive chaos. But with the help of her cheerful (and handsome) neighbor Walter, she just might rediscover the joy of the season.",
+          "date": "2026-12-07",
+          "poster": "https://images.justwatch.com/poster/356304329/s332/yes-santa.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Yes%2C%20Santa%20el%C5%91zetes"
         }
       ]
     }
