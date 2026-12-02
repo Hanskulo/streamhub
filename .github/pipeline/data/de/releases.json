@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-11-29T17:45",
-  "week": "2026-11-29",
+  "generated_at": "2026-12-02T06:51",
+  "week": "2026-12-02",
   "by_provider": {
-    "netflix": [],
+    "netflix": [
+      {
+        "title": "Ungeschützt: Mord in Galicien",
+        "media": "film",
+        "genres": [
+          "Krimi",
+          "Dokumentation"
+        ],
+        "overview": "Im April 2015 wurde Isabel Fuentes von mutmaßlichen Einbrechern halb tot in ihrem Zuhause im Dorf Pazos in der Nähe von Verín zurückgelassen. 37 Tage später wird sie in ihrem Krankenzimmer ermordet.",
+        "date": "2026-11-06",
+        "poster": "https://images.justwatch.com/poster/356623845/s332/unprotected-murder-in-galicia.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Ungesch%C3%BCtzt%3A%20Mord%20in%20Galicien%20Trailer"
+      }
+    ],
     "amazon-prime-video": [
       {
         "title": "Clashing Through the Snow – Ein Weihnachts-Roadtrip",
@@ -15,17 +28,6 @@
         "date": "2026-11-23",
         "poster": "https://images.justwatch.com/poster/356845970/s332/szerelem-kerulouton.jpg",
         "trailer": "https://www.youtube.com/results?search_query=Clashing%20Through%20the%20Snow%20%E2%80%93%20Ein%20Weihnachts-Roadtrip%20Trailer"
-      },
-      {
-        "title": "Amazon Music Live: Doja Cat",
-        "media": "film",
-        "genres": [
-          "Musik"
-        ],
-        "overview": "Doja Cat Performing The Vie Tour Live At The Forum.",
-        "date": "2026-10-30",
-        "poster": "https://images.justwatch.com/poster/356508461/s332/amazon-music-live-doja-cat.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Amazon%20Music%20Live%3A%20Doja%20Cat%20Trailer"
       }
     ],
     "apple-tv": [
@@ -55,33 +57,20 @@
         "trailer": "https://www.youtube.com/results?search_query=Being%20Heumann%20Trailer"
       },
       {
-        "title": "Nocturne",
+        "title": "Awkwafina: Küchen-Quereinsteigerin",
         "media": "sorozat",
         "genres": [
-          "Krimi",
-          "Drama",
-          "Thriller"
+          "Dokumentation",
+          "Reality"
         ],
-        "overview": "Als ein totgeglaubtes Opfer des berüchtigten Serienmörders Jurek Walter unerwartet lebend aufgefunden wird, beginnt für Detective Jonah Lynn ein Wettlauf gegen die Zeit, denn eine Person wird immer noch vermisst. Währenddessen wagt sich seine Protegée Saga Bauer undercover in die Höhle des Löwen, um dem Mörder die entscheidenden Hinweise abzuringen.",
-        "date": "2026-10-30",
-        "poster": "https://images.justwatch.com/poster/355257001/s332/nocturne.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Nocturne%20Trailer"
+        "overview": "Hollywood-Schauspielerin und Komikerin Nora Lum (alias Awkwafina), entstammt dem Restaurant-Adel, kann aber nicht kochen. Begleite den Star auf einem inspirierenden kulinarischen Roadtrip, bei dem sie das Handwerk lernt und versucht, das geliebte China-Restaurant ihrer Familie wiederzubeleben.",
+        "date": "2026-11-06",
+        "poster": "https://images.justwatch.com/poster/356671418/s332/awkwafina-the-unlikely-cook.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Awkwafina%3A%20K%C3%BCchen-Quereinsteigerin%20Trailer"
       }
     ],
     "disney-plus": [],
-    "apple-tv-store": [
-      {
-        "title": "Into Black",
-        "media": "film",
-        "genres": [
-          "Thriller"
-        ],
-        "overview": "Amidst the chaos and destruction of the London Blitz, four women become trapped in an abandoned warehouse, where they must fight to survive against a murderous stranger known as The Blackout Ripper. Inspired by true events.",
-        "date": "2026-11-10",
-        "poster": "https://images.justwatch.com/poster/355142291/s332/into-black.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Into%20Black%20Trailer"
-      }
-    ],
+    "apple-tv-store": [],
     "youtube-premium": [],
     "curiosity-stream": [],
     "docsville": [],
@@ -93,21 +82,7 @@
     "hoichoi": [],
     "cultpix": [],
     "filmbox-stream": [],
-    "sun-nxt": [
-      {
-        "title": "Enemy of the Smuggler",
-        "media": "film",
-        "genres": [
-          "Action",
-          "Krimi",
-          "Thriller"
-        ],
-        "overview": "Inspired by real customs investigations, a relentless battle unfolds against organized smuggling networks, exposing the hidden world of coastal operations, airport cartels and the officers determined to stop them.",
-        "date": "2026-10-30",
-        "poster": "https://images.justwatch.com/poster/356904716/s332/enemy-of-the-smuggler.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Enemy%20of%20the%20Smuggler%20Trailer"
-      }
-    ],
+    "sun-nxt": [],
     "skyshowtime": [
       {
         "title": "Savage Mountain",

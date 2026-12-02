@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-11-29T17:45",
-  "week": "2026-11-29",
+  "generated_at": "2026-12-02T06:50",
+  "week": "2026-12-02",
   "by_provider": {
-    "netflix": [],
+    "netflix": [
+      {
+        "title": "Unprotected: Murder in Galicia",
+        "media": "film",
+        "genres": [
+          "Crime",
+          "Documentary"
+        ],
+        "overview": "In 2015, alleged thieves left Isabel Fuentes near death in her own home. This documentary traces how suspicions quickly fell on her circle of trust.",
+        "date": "2026-11-06",
+        "poster": "https://images.justwatch.com/poster/356623845/s332/unprotected-murder-in-galicia.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Unprotected%3A%20Murder%20in%20Galicia%20trailer"
+      }
+    ],
     "amazon-prime-video": [
       {
         "title": "Clashing Through the Snow",
@@ -15,17 +28,6 @@
         "date": "2026-11-23",
         "poster": "https://images.justwatch.com/poster/356845971/s332/szerelem-kerulouton.jpg",
         "trailer": "https://www.youtube.com/results?search_query=Clashing%20Through%20the%20Snow%20trailer"
-      },
-      {
-        "title": "Amazon Music Live: Doja Cat",
-        "media": "film",
-        "genres": [
-          "Music"
-        ],
-        "overview": "Doja Cat Performing The Vie Tour Live At The Forum.",
-        "date": "2026-10-30",
-        "poster": "https://images.justwatch.com/poster/356508461/s332/amazon-music-live-doja-cat.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Amazon%20Music%20Live%3A%20Doja%20Cat%20trailer"
       }
     ],
     "apple-tv": [
@@ -55,33 +57,20 @@
         "trailer": "https://www.youtube.com/results?search_query=Being%20Heumann%20trailer"
       },
       {
-        "title": "Nocturne",
+        "title": "Awkwafina: The Unlikely Cook",
         "media": "sorozat",
         "genres": [
-          "Crime",
-          "Drama",
-          "Thriller"
+          "Documentary",
+          "Reality"
         ],
-        "overview": "When a victim of serial killer Jurek Walter turns up alive, detective Jonah Lynn races to find the one person still missing, while his protégé Saga Bauer goes undercover for answers from the killer himself. Based on the bestselling novel by Lars Kepler.",
-        "date": "2026-10-30",
-        "poster": "https://images.justwatch.com/poster/354518072/s332/nocturne.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Nocturne%20trailer"
+        "overview": "Follows Awkwafina as she embarks on a deeply personal cross-country journey exploring contemporary Asian American cuisine, starting with her family's own legacy, despite growing up in the family business but being unable to cook at all.",
+        "date": "2026-11-06",
+        "poster": "https://images.justwatch.com/poster/356671419/s332/awkwafina-the-unlikely-cook.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Awkwafina%3A%20The%20Unlikely%20Cook%20trailer"
       }
     ],
     "disney-plus": [],
-    "apple-tv-store": [
-      {
-        "title": "Into Black",
-        "media": "film",
-        "genres": [
-          "Thriller"
-        ],
-        "overview": "Amidst the chaos and destruction of the London Blitz, four women become trapped in an abandoned warehouse, where they must fight to survive against a murderous stranger known as The Blackout Ripper. Inspired by true events.",
-        "date": "2026-11-10",
-        "poster": "https://images.justwatch.com/poster/355142291/s332/into-black.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Into%20Black%20trailer"
-      }
-    ],
+    "apple-tv-store": [],
     "youtube-premium": [],
     "curiosity-stream": [],
     "docsville": [],
@@ -93,21 +82,7 @@
     "hoichoi": [],
     "cultpix": [],
     "filmbox-stream": [],
-    "sun-nxt": [
-      {
-        "title": "Enemy of the Smuggler",
-        "media": "film",
-        "genres": [
-          "Action",
-          "Crime",
-          "Thriller"
-        ],
-        "overview": "Inspired by real customs investigations, a relentless battle unfolds against organized smuggling networks, exposing the hidden world of coastal operations, airport cartels and the officers determined to stop them.",
-        "date": "2026-10-30",
-        "poster": "https://images.justwatch.com/poster/356904716/s332/enemy-of-the-smuggler.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Enemy%20of%20the%20Smuggler%20trailer"
-      }
-    ],
+    "sun-nxt": [],
     "skyshowtime": [
       {
         "title": "Savage Mountain",

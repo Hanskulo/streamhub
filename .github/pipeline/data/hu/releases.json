@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-11-29T17:45",
-  "week": "2026-11-29",
+  "generated_at": "2026-12-02T06:50",
+  "week": "2026-12-02",
   "by_provider": {
-    "netflix": [],
+    "netflix": [
+      {
+        "title": "Védtelen: Galiciai gyilkosság",
+        "media": "film",
+        "genres": [
+          "Krimi",
+          "Dokumentum"
+        ],
+        "overview": "2015 áprilisában a galíciai Verínhez tartozó Pazos faluban Isabel Fuentest saját otthonában brutális támadás éri: a látszat szerint betörők hagyják életveszélyes állapotban. Az ügyön dolgozó Guardia Civil-őrmester azonban hamar kételkedni kezd a történetben, és úgy érzi, a nyomok inkább családon belüli, nemi alapú erőszakra utalnak. Miközben Isabel a kórházban lábadozik, a hatóságok és a környezete próbálják megérteni, mi történt valójában, ám a figyelmeztetések és a védelem hiányosságai ellenére a nő harminchét nappal később éppen a kórházi szobájában válik gyilkosság áldozatává. A dokumentumfilm nyomozók, orvosok, rokonok, szomszédok és újságírók megszólalásain keresztül rekonstruálja az esetet, és arra keresi a választ, hogyan történhetett meg, hogy egy veszélyben lévő áldozatot a rendszer nem tudott megvédeni.",
+        "date": "2026-11-06",
+        "poster": "https://images.justwatch.com/poster/356623845/s332/unprotected-murder-in-galicia.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=V%C3%A9dtelen%3A%20Galiciai%20gyilkoss%C3%A1g%20el%C5%91zetes"
+      }
+    ],
     "amazon-prime-video": [
       {
         "title": "Szerelem kerülőúton",
@@ -15,17 +28,6 @@
         "date": "2026-11-23",
         "poster": "https://images.justwatch.com/poster/357719880/s332/szerelem-kerulouton.jpg",
         "trailer": "https://www.youtube.com/results?search_query=Szerelem%20ker%C3%BCl%C5%91%C3%BAton%20el%C5%91zetes"
-      },
-      {
-        "title": "Amazon Music Live: Doja Cat",
-        "media": "film",
-        "genres": [
-          "Zene"
-        ],
-        "overview": "Doja Cat Performing The Vie Tour Live At The Forum.",
-        "date": "2026-10-30",
-        "poster": "https://images.justwatch.com/poster/356508461/s332/amazon-music-live-doja-cat.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Amazon%20Music%20Live%3A%20Doja%20Cat%20el%C5%91zetes"
       }
     ],
     "apple-tv": [
@@ -55,33 +57,20 @@
         "trailer": "https://www.youtube.com/results?search_query=Being%20Heumann%20el%C5%91zetes"
       },
       {
-        "title": "Nocturne",
+        "title": "Awkwafina: The Unlikely Cook",
         "media": "sorozat",
         "genres": [
-          "Krimi",
-          "Dráma",
-          "Thriller"
+          "Dokumentum",
+          "Reality"
         ],
-        "overview": "Amikor a hírhedt sorozatgyilkos, Jurek Walter egyik áldozata váratlanul élve bukkan fel, Jonah Lynn nyomozó az idővel versenyt futva próbálja megtalálni az utolsó, még eltűntként kezelt személyt, míg tanítványa, Saga Bauer beépül, hogy közvetlenül a gyilkostól szerezzen válaszokat.",
-        "date": "2026-10-30",
-        "poster": "https://images.justwatch.com/poster/354518072/s332/nocturne.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Nocturne%20el%C5%91zetes"
+        "overview": "A hollywoodi színésznő és komikus Nora Lum (azaz Awkwafina) elit vendéglős családból származik... de nem tud főzni. Csatlakozz a sztárhoz egy inspiráló kulináris utazásra, ahol kitanulja a szakmát, és megpróbálja feltámasztani a családja szeretett kínai kajáldáját!",
+        "date": "2026-11-06",
+        "poster": "https://images.justwatch.com/poster/356671419/s332/awkwafina-the-unlikely-cook.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Awkwafina%3A%20The%20Unlikely%20Cook%20el%C5%91zetes"
       }
     ],
     "disney-plus": [],
-    "apple-tv-store": [
-      {
-        "title": "Into Black",
-        "media": "film",
-        "genres": [
-          "Thriller"
-        ],
-        "overview": "Amidst the chaos and destruction of the London Blitz, four women become trapped in an abandoned warehouse, where they must fight to survive against a murderous stranger known as The Blackout Ripper. Inspired by true events.",
-        "date": "2026-11-10",
-        "poster": "https://images.justwatch.com/poster/355142291/s332/into-black.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Into%20Black%20el%C5%91zetes"
-      }
-    ],
+    "apple-tv-store": [],
     "youtube-premium": [],
     "curiosity-stream": [],
     "docsville": [],
@@ -93,21 +82,7 @@
     "hoichoi": [],
     "cultpix": [],
     "filmbox-stream": [],
-    "sun-nxt": [
-      {
-        "title": "Enemy of the Smuggler",
-        "media": "film",
-        "genres": [
-          "Akció",
-          "Krimi",
-          "Thriller"
-        ],
-        "overview": "Inspired by real customs investigations, a relentless battle unfolds against organized smuggling networks, exposing the hidden world of coastal operations, airport cartels and the officers determined to stop them.",
-        "date": "2026-10-30",
-        "poster": "https://images.justwatch.com/poster/356904716/s332/enemy-of-the-smuggler.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Enemy%20of%20the%20Smuggler%20el%C5%91zetes"
-      }
-    ],
+    "sun-nxt": [],
     "skyshowtime": [
       {
         "title": "Savage Mountain",
