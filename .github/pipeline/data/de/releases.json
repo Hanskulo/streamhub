@@ -1,21 +1,8 @@
 {
-  "generated_at": "2026-12-02T06:51",
-  "week": "2026-12-02",
+  "generated_at": "2026-12-04T06:58",
+  "week": "2026-12-04",
   "by_provider": {
-    "netflix": [
-      {
-        "title": "Ungeschützt: Mord in Galicien",
-        "media": "film",
-        "genres": [
-          "Krimi",
-          "Dokumentation"
-        ],
-        "overview": "Im April 2015 wurde Isabel Fuentes von mutmaßlichen Einbrechern halb tot in ihrem Zuhause im Dorf Pazos in der Nähe von Verín zurückgelassen. 37 Tage später wird sie in ihrem Krankenzimmer ermordet.",
-        "date": "2026-11-06",
-        "poster": "https://images.justwatch.com/poster/356623845/s332/unprotected-murder-in-galicia.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Ungesch%C3%BCtzt%3A%20Mord%20in%20Galicien%20Trailer"
-      }
-    ],
+    "netflix": [],
     "amazon-prime-video": [
       {
         "title": "Clashing Through the Snow – Ein Weihnachts-Roadtrip",
@@ -31,6 +18,18 @@
       }
     ],
     "apple-tv": [
+      {
+        "title": "Die Fraggles: Ein großes Geschenk",
+        "media": "film",
+        "genres": [
+          "Komödie",
+          "Familie"
+        ],
+        "overview": "Feiertage in Fraggle Rock und Wembley will Festtagsfreude verbreiten. Doch als Stimmung und Vorfreude immer mehr nachlassen, muss Wembley herausfinden, was die Feiertage wirklich feiernswert macht.",
+        "date": "2026-12-03",
+        "poster": "https://images.justwatch.com/poster/356889271/s332/fraggle-rock-unnepi-ajandek.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Die%20Fraggles%3A%20Ein%20gro%C3%9Fes%20Geschenk%20Trailer"
+      },
       {
         "title": "Warrior Kid",
         "media": "film",
@@ -55,21 +54,23 @@
         "date": "2026-11-06",
         "poster": "https://images.justwatch.com/poster/355415060/s332/being-heumann.jpg",
         "trailer": "https://www.youtube.com/results?search_query=Being%20Heumann%20Trailer"
-      },
-      {
-        "title": "Awkwafina: Küchen-Quereinsteigerin",
-        "media": "sorozat",
-        "genres": [
-          "Dokumentation",
-          "Reality"
-        ],
-        "overview": "Hollywood-Schauspielerin und Komikerin Nora Lum (alias Awkwafina), entstammt dem Restaurant-Adel, kann aber nicht kochen. Begleite den Star auf einem inspirierenden kulinarischen Roadtrip, bei dem sie das Handwerk lernt und versucht, das geliebte China-Restaurant ihrer Familie wiederzubeleben.",
-        "date": "2026-11-06",
-        "poster": "https://images.justwatch.com/poster/356671418/s332/awkwafina-the-unlikely-cook.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Awkwafina%3A%20K%C3%BCchen-Quereinsteigerin%20Trailer"
       }
     ],
-    "disney-plus": [],
+    "disney-plus": [
+      {
+        "title": "Vienna Game",
+        "media": "sorozat",
+        "genres": [
+          "Komödie",
+          "Drama",
+          "Historie"
+        ],
+        "overview": "Während Napoleon Bonaparte nach Elba verbannt ist, feiern und verhandeln Könige und Kronprinzen, Minister und Spione, adlige Damen und Mätressen, Glücksritter, Erfinder, Künstler und Konkubinen in Wien. Hier entscheidet sich das Schicksal Europas auf der Tanzfläche und im Boudoir.",
+        "date": "2026-11-18",
+        "poster": "https://images.justwatch.com/poster/358170791/s332/vienna-game.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Vienna%20Game%20Trailer"
+      }
+    ],
     "apple-tv-store": [],
     "youtube-premium": [],
     "curiosity-stream": [],

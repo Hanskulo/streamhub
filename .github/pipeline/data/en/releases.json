@@ -1,21 +1,8 @@
 {
-  "generated_at": "2026-12-02T06:50",
-  "week": "2026-12-02",
+  "generated_at": "2026-12-04T06:58",
+  "week": "2026-12-04",
   "by_provider": {
-    "netflix": [
-      {
-        "title": "Unprotected: Murder in Galicia",
-        "media": "film",
-        "genres": [
-          "Crime",
-          "Documentary"
-        ],
-        "overview": "In 2015, alleged thieves left Isabel Fuentes near death in her own home. This documentary traces how suspicions quickly fell on her circle of trust.",
-        "date": "2026-11-06",
-        "poster": "https://images.justwatch.com/poster/356623845/s332/unprotected-murder-in-galicia.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Unprotected%3A%20Murder%20in%20Galicia%20trailer"
-      }
-    ],
+    "netflix": [],
     "amazon-prime-video": [
       {
         "title": "Clashing Through the Snow",
@@ -31,6 +18,18 @@
       }
     ],
     "apple-tv": [
+      {
+        "title": "Fraggle Rock: A Holiday Gift",
+        "media": "film",
+        "genres": [
+          "Comedy",
+          "Family"
+        ],
+        "overview": "It's the holiday season in Fraggle Rock, and Wembley can't wait to spread cheer as the Spirit Captain. But when the festive spirit starts fading, Wembley sets out to discover what truly makes the season special.",
+        "date": "2026-12-03",
+        "poster": "https://images.justwatch.com/poster/356889312/s332/fraggle-rock-unnepi-ajandek.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Fraggle%20Rock%3A%20A%20Holiday%20Gift%20trailer"
+      },
       {
         "title": "Way of the Warrior Kid",
         "media": "film",
@@ -55,21 +54,23 @@
         "date": "2026-11-06",
         "poster": "https://images.justwatch.com/poster/355415060/s332/being-heumann.jpg",
         "trailer": "https://www.youtube.com/results?search_query=Being%20Heumann%20trailer"
-      },
-      {
-        "title": "Awkwafina: The Unlikely Cook",
-        "media": "sorozat",
-        "genres": [
-          "Documentary",
-          "Reality"
-        ],
-        "overview": "Follows Awkwafina as she embarks on a deeply personal cross-country journey exploring contemporary Asian American cuisine, starting with her family's own legacy, despite growing up in the family business but being unable to cook at all.",
-        "date": "2026-11-06",
-        "poster": "https://images.justwatch.com/poster/356671419/s332/awkwafina-the-unlikely-cook.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Awkwafina%3A%20The%20Unlikely%20Cook%20trailer"
       }
     ],
-    "disney-plus": [],
+    "disney-plus": [
+      {
+        "title": "Vienna Game",
+        "media": "sorozat",
+        "genres": [
+          "Comedy",
+          "Drama",
+          "History"
+        ],
+        "overview": "While Napoleon Bonaparte is exiled on Elba, kings and crown princes, ministers and spies, noblewomen and mistresses, adventurers, inventors, artists, and concubines gather in Vienna to celebrate and negotiate. Here, the fate of Europe is decided on the dance floor and in the boudoir.",
+        "date": "2026-11-18",
+        "poster": "https://images.justwatch.com/poster/356358071/s332/vienna-game.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Vienna%20Game%20trailer"
+      }
+    ],
     "apple-tv-store": [],
     "youtube-premium": [],
     "curiosity-stream": [],

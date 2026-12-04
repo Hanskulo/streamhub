@@ -1,21 +1,8 @@
 {
-  "generated_at": "2026-12-02T06:50",
-  "week": "2026-12-02",
+  "generated_at": "2026-12-04T06:57",
+  "week": "2026-12-04",
   "by_provider": {
-    "netflix": [
-      {
-        "title": "Védtelen: Galiciai gyilkosság",
-        "media": "film",
-        "genres": [
-          "Krimi",
-          "Dokumentum"
-        ],
-        "overview": "2015 áprilisában a galíciai Verínhez tartozó Pazos faluban Isabel Fuentest saját otthonában brutális támadás éri: a látszat szerint betörők hagyják életveszélyes állapotban. Az ügyön dolgozó Guardia Civil-őrmester azonban hamar kételkedni kezd a történetben, és úgy érzi, a nyomok inkább családon belüli, nemi alapú erőszakra utalnak. Miközben Isabel a kórházban lábadozik, a hatóságok és a környezete próbálják megérteni, mi történt valójában, ám a figyelmeztetések és a védelem hiányosságai ellenére a nő harminchét nappal később éppen a kórházi szobájában válik gyilkosság áldozatává. A dokumentumfilm nyomozók, orvosok, rokonok, szomszédok és újságírók megszólalásain keresztül rekonstruálja az esetet, és arra keresi a választ, hogyan történhetett meg, hogy egy veszélyben lévő áldozatot a rendszer nem tudott megvédeni.",
-        "date": "2026-11-06",
-        "poster": "https://images.justwatch.com/poster/356623845/s332/unprotected-murder-in-galicia.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=V%C3%A9dtelen%3A%20Galiciai%20gyilkoss%C3%A1g%20el%C5%91zetes"
-      }
-    ],
+    "netflix": [],
     "amazon-prime-video": [
       {
         "title": "Szerelem kerülőúton",
@@ -31,6 +18,18 @@
       }
     ],
     "apple-tv": [
+      {
+        "title": "Fraggle Rock: Ünnepi ajándék",
+        "media": "film",
+        "genres": [
+          "Vígjáték",
+          "Családi"
+        ],
+        "overview": "Fraggle Rockban ünnepi időszak van, és Wembley alig várja, hogy az „Áhítat Kapitány” szerepében vidámságot teremtsen. Amikor azonban az ünnepi hangulat kezd elhalványulni, Wembley elindul, hogy kiderítse, mi is teszi igazán különlegessé ezt az időszakot.",
+        "date": "2026-12-03",
+        "poster": "https://images.justwatch.com/poster/356889291/s332/fraggle-rock-unnepi-ajandek.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Fraggle%20Rock%3A%20%C3%9Cnnepi%20aj%C3%A1nd%C3%A9k%20el%C5%91zetes"
+      },
       {
         "title": "Way of the Warrior Kid",
         "media": "film",
@@ -55,21 +54,23 @@
         "date": "2026-11-06",
         "poster": "https://images.justwatch.com/poster/355415060/s332/being-heumann.jpg",
         "trailer": "https://www.youtube.com/results?search_query=Being%20Heumann%20el%C5%91zetes"
-      },
-      {
-        "title": "Awkwafina: The Unlikely Cook",
-        "media": "sorozat",
-        "genres": [
-          "Dokumentum",
-          "Reality"
-        ],
-        "overview": "A hollywoodi színésznő és komikus Nora Lum (azaz Awkwafina) elit vendéglős családból származik... de nem tud főzni. Csatlakozz a sztárhoz egy inspiráló kulináris utazásra, ahol kitanulja a szakmát, és megpróbálja feltámasztani a családja szeretett kínai kajáldáját!",
-        "date": "2026-11-06",
-        "poster": "https://images.justwatch.com/poster/356671419/s332/awkwafina-the-unlikely-cook.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Awkwafina%3A%20The%20Unlikely%20Cook%20el%C5%91zetes"
       }
     ],
-    "disney-plus": [],
+    "disney-plus": [
+      {
+        "title": "Bécsi játék",
+        "media": "sorozat",
+        "genres": [
+          "Vígjáték",
+          "Dráma",
+          "Történelmi"
+        ],
+        "overview": "1814. Napóleon Elba szigetén vesztegel, miközben királyok, hercegek, miniszterek, udvarhölgyek, szeretők, kémek, kalandorok, feltalálók, művészek és prostituáltak érkeznek Bécsbe, ahol Európa jövőjéről döntenek. Intrikákat szőnek, kémkednek, zsarolnak, fenyegetnek, csalnak, táncolnak, isznak, lakomáznak, reménykednek, szeretnek, gyűlölnek és ölnek. Elkezdődik a szerencse, a szerelem és a hatalom nagy játszmája a bécsi kongresszus kulisszái mögött.",
+        "date": "2026-11-18",
+        "poster": "https://images.justwatch.com/poster/356358071/s332/vienna-game.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=B%C3%A9csi%20j%C3%A1t%C3%A9k%20el%C5%91zetes"
+      }
+    ],
     "apple-tv-store": [],
     "youtube-premium": [],
     "curiosity-stream": [],
