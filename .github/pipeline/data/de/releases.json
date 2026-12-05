@@ -1,9 +1,20 @@
 {
-  "generated_at": "2026-12-04T06:58",
-  "week": "2026-12-04",
+  "generated_at": "2026-12-05T17:56",
+  "week": "2026-12-05",
   "by_provider": {
     "netflix": [],
     "amazon-prime-video": [
+      {
+        "title": "Alan Carr's Great Big Bucket List",
+        "media": "sorozat",
+        "genres": [
+          "Reality"
+        ],
+        "overview": "This series sees Alan and some of his comic friends embark on an international mission to road-test classic 'bucket list' experiences, determining which of them are truly 'try before you die' — and which should never be spoken of again…",
+        "date": "2026-11-27",
+        "poster": "https://images.justwatch.com/poster/357154286/s332/alan-carrs-great-big-bucket-list.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Alan%20Carr%27s%20Great%20Big%20Bucket%20List%20Trailer"
+      },
       {
         "title": "Clashing Through the Snow – Ein Weihnachts-Roadtrip",
         "media": "film",
@@ -57,6 +68,18 @@
       }
     ],
     "disney-plus": [
+      {
+        "title": "Diario di una schiappa a Natale: Una vacanza da panico",
+        "media": "film",
+        "genres": [
+          "Animation",
+          "Familie"
+        ],
+        "overview": "Greg Heffley ist zurück und erlebt in „Gregs Tagebuch zu Weihnachten: Und tschüss!“ sein nächstes turbulentes Familienabenteuer zur Weihnachtszeit!\n\nUm dem bevorstehenden Feiertagsstress zu entkommen, beschließt Familie Heffley kurzerhand – sehr zu Gregs Missfallen –, dem ganzen Trubel den Rücken zu kehren und sich in einem All-inclusive-Resort auf einer tropischen Insel eine wohlverdiente Auszeit zu gönnen.\n\nDoch statt Sonne, Erholung und unbeschwertem Urlaubsvergnügen erwartet die Heffleys ein chaotisches Abenteuer, bei dem ein urkomisches Missgeschick das nächste jagt. Schon bald muss die Familie feststellen, dass das vermeintliche Inselparadies nicht immer hält, was es verspricht. Können die Heffleys ihren Urlaub noch retten, oder endet ihre Traumreise in einer einzigen Katastrophe?\n\nDer brandneue Animationsfilm basiert auf der weltweit erfolgreichen Buchreihe von Jeff Kinney. Regie führt Matt Danner („Gregs Tagebuch: Jetzt reicht’s!“), während Jeff Kinney selbst für das Drehbuch und die Produktion verantwortlich zeichnet.\n\nEinige Sequenzen enthalten Blitzlicht-Effekte, die sich auf lichtempfindliche Zuschauer auswirken können.",
+        "date": "2026-12-04",
+        "poster": "https://images.justwatch.com/poster/358366379/s332/egy-ropi-naploja-karacsony-lepjunk-le.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Diario%20di%20una%20schiappa%20a%20Natale%3A%20Una%20vacanza%20da%20panico%20Trailer"
+      },
       {
         "title": "Vienna Game",
         "media": "sorozat",

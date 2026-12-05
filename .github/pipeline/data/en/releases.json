@@ -1,9 +1,20 @@
 {
-  "generated_at": "2026-12-04T06:58",
-  "week": "2026-12-04",
+  "generated_at": "2026-12-05T17:55",
+  "week": "2026-12-05",
   "by_provider": {
     "netflix": [],
     "amazon-prime-video": [
+      {
+        "title": "Alan Carr's Great Big Bucket List",
+        "media": "sorozat",
+        "genres": [
+          "Reality"
+        ],
+        "overview": "This series sees Alan and some of his comic friends embark on an international mission to road-test classic 'bucket list' experiences, determining which of them are truly 'try before you die' — and which should never be spoken of again…",
+        "date": "2026-11-27",
+        "poster": "https://images.justwatch.com/poster/357154286/s332/alan-carrs-great-big-bucket-list.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Alan%20Carr%27s%20Great%20Big%20Bucket%20List%20trailer"
+      },
       {
         "title": "Clashing Through the Snow",
         "media": "film",
@@ -57,6 +68,18 @@
       }
     ],
     "disney-plus": [
+      {
+        "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+        "media": "film",
+        "genres": [
+          "Animation",
+          "Family"
+        ],
+        "overview": "With the stress of the holidays fast approaching, the Heffley family—to Greg's dismay—makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
+        "date": "2026-12-04",
+        "poster": "https://images.justwatch.com/poster/357269006/s332/egy-ropi-naploja-karacsony-lepjunk-le.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Diary%20of%20a%20Wimpy%20Kid%20Christmas%3A%20The%20Getaway%20trailer"
+      },
       {
         "title": "Vienna Game",
         "media": "sorozat",

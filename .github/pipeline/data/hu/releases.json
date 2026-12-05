@@ -1,9 +1,20 @@
 {
-  "generated_at": "2026-12-04T06:57",
-  "week": "2026-12-04",
+  "generated_at": "2026-12-05T17:55",
+  "week": "2026-12-05",
   "by_provider": {
     "netflix": [],
     "amazon-prime-video": [
+      {
+        "title": "Alan Carr's Great Big Bucket List",
+        "media": "sorozat",
+        "genres": [
+          "Reality"
+        ],
+        "overview": "This series sees Alan and some of his comic friends embark on an international mission to road-test classic 'bucket list' experiences, determining which of them are truly 'try before you die' — and which should never be spoken of again…",
+        "date": "2026-11-27",
+        "poster": "https://images.justwatch.com/poster/357154286/s332/alan-carrs-great-big-bucket-list.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Alan%20Carr%27s%20Great%20Big%20Bucket%20List%20el%C5%91zetes"
+      },
       {
         "title": "Szerelem kerülőúton",
         "media": "film",
@@ -57,6 +68,18 @@
       }
     ],
     "disney-plus": [
+      {
+        "title": "Egy ropi naplója: Karácsony - Lépjünk le!",
+        "media": "film",
+        "genres": [
+          "Animáció",
+          "Családi"
+        ],
+        "overview": "Greg Heffley idén újabb családi kalamajkával tér vissza az Egy ropi naplója: Karácsony – lépjünk le! című rajzfilmben. A Heffley család a karácsonyi feszültség közeledtével – és Greg rémületére – úgy dönt, hogy az utolsó pillanatban egy all-inclusive tengerparti üdülőhelyre menekül eltölteni jól megérdemelt pihenését. Csetlés-botlásaik nyomán hamarosan rájönnek, hogy az éden nem olyan békés hely, amilyennek lennie kellene. Vajon jól végződik a kaland a szigeten, vagy katasztrófa lesz belőle? A Jeff Kinney világszerte ismert könyvsorozata alapján készült animációs film rendezője Matt Danner (Egy ropi naplója: Az utolsó szalmaszál), forgatókönyvírója és producere maga Kinney.\n\nA filmben előforduló villódzó fények zavarhatják a fényhatásokra érzékeny nézőket.",
+        "date": "2026-12-04",
+        "poster": "https://images.justwatch.com/poster/357269006/s332/egy-ropi-naploja-karacsony-lepjunk-le.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Egy%20ropi%20napl%C3%B3ja%3A%20Kar%C3%A1csony%20-%20L%C3%A9pj%C3%BCnk%20le%21%20el%C5%91zetes"
+      },
       {
         "title": "Bécsi játék",
         "media": "sorozat",
