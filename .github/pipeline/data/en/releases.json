@@ -1,20 +1,9 @@
 {
-  "generated_at": "2026-12-05T17:55",
-  "week": "2026-12-05",
+  "generated_at": "2026-12-07T22:48",
+  "week": "2026-12-07",
   "by_provider": {
     "netflix": [],
     "amazon-prime-video": [
-      {
-        "title": "Alan Carr's Great Big Bucket List",
-        "media": "sorozat",
-        "genres": [
-          "Reality"
-        ],
-        "overview": "This series sees Alan and some of his comic friends embark on an international mission to road-test classic 'bucket list' experiences, determining which of them are truly 'try before you die' — and which should never be spoken of again…",
-        "date": "2026-11-27",
-        "poster": "https://images.justwatch.com/poster/357154286/s332/alan-carrs-great-big-bucket-list.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Alan%20Carr%27s%20Great%20Big%20Bucket%20List%20trailer"
-      },
       {
         "title": "Clashing Through the Snow",
         "media": "film",
@@ -23,7 +12,7 @@
           "Romance"
         ],
         "overview": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected.",
-        "date": "2026-11-23",
+        "date": "2026-11-11",
         "poster": "https://images.justwatch.com/poster/356845971/s332/szerelem-kerulouton.jpg",
         "trailer": "https://www.youtube.com/results?search_query=Clashing%20Through%20the%20Snow%20trailer"
       }
@@ -53,18 +42,6 @@
         "date": "2026-11-20",
         "poster": "https://images.justwatch.com/poster/356296095/s332/way-of-the-warrior-kid.jpg",
         "trailer": "https://www.youtube.com/results?search_query=Way%20of%20the%20Warrior%20Kid%20trailer"
-      },
-      {
-        "title": "Being Heumann",
-        "media": "film",
-        "genres": [
-          "Drama",
-          "History"
-        ],
-        "overview": "Scrappy, defiant, and done being treated like a burden, Judy Heumann turns her outrage into a revolution. In 1977, she and more than 100 disability rights protestors send a very loud message: The system is broken—not us.",
-        "date": "2026-11-06",
-        "poster": "https://images.justwatch.com/poster/355415060/s332/being-heumann.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Being%20Heumann%20trailer"
       }
     ],
     "disney-plus": [
@@ -73,6 +50,7 @@
         "media": "film",
         "genres": [
           "Animation",
+          "Comedy",
           "Family"
         ],
         "overview": "With the stress of the holidays fast approaching, the Heffley family—to Greg's dismay—makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
@@ -94,7 +72,19 @@
         "trailer": "https://www.youtube.com/results?search_query=Vienna%20Game%20trailer"
       }
     ],
-    "apple-tv-store": [],
+    "apple-tv-store": [
+      {
+        "title": "Into Black",
+        "media": "film",
+        "genres": [
+          "Thriller"
+        ],
+        "overview": "Amidst the chaos and destruction of the London Blitz, four women become trapped in an abandoned warehouse, where they must fight to survive against a murderous stranger known as The Blackout Ripper. Inspired by true events.",
+        "date": "2026-11-10",
+        "poster": "https://images.justwatch.com/poster/355142291/s332/into-black.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Into%20Black%20trailer"
+      }
+    ],
     "youtube-premium": [],
     "curiosity-stream": [],
     "docsville": [],

@@ -1,20 +1,9 @@
 {
-  "generated_at": "2026-12-05T17:56",
-  "week": "2026-12-05",
+  "generated_at": "2026-12-07T22:49",
+  "week": "2026-12-07",
   "by_provider": {
     "netflix": [],
     "amazon-prime-video": [
-      {
-        "title": "Alan Carr's Great Big Bucket List",
-        "media": "sorozat",
-        "genres": [
-          "Reality"
-        ],
-        "overview": "This series sees Alan and some of his comic friends embark on an international mission to road-test classic 'bucket list' experiences, determining which of them are truly 'try before you die' — and which should never be spoken of again…",
-        "date": "2026-11-27",
-        "poster": "https://images.justwatch.com/poster/357154286/s332/alan-carrs-great-big-bucket-list.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Alan%20Carr%27s%20Great%20Big%20Bucket%20List%20Trailer"
-      },
       {
         "title": "Clashing Through the Snow – Ein Weihnachts-Roadtrip",
         "media": "film",
@@ -23,7 +12,7 @@
           "Romantik"
         ],
         "overview": "Ein Schneesturm kurz vor Weihnachten zwingt die rivalisierenden Lektoren Ryan Mitchell und Hannah Hendricks, sich einen Mietwagen zu teilen - denn in New York wartet ein Deal, der ihre Karriere retten könnte. Zwischen Pannen und Umwegen durch Kleinstädte zeigt der Weihnachtszauber Wirkung, und aus erbitterter Rivalität wird etwas, das niemand kommen sah.",
-        "date": "2026-11-23",
+        "date": "2026-11-11",
         "poster": "https://images.justwatch.com/poster/356845970/s332/szerelem-kerulouton.jpg",
         "trailer": "https://www.youtube.com/results?search_query=Clashing%20Through%20the%20Snow%20%E2%80%93%20Ein%20Weihnachts-Roadtrip%20Trailer"
       }
@@ -53,32 +42,21 @@
         "date": "2026-11-20",
         "poster": "https://images.justwatch.com/poster/356325760/s332/way-of-the-warrior-kid.jpg",
         "trailer": "https://www.youtube.com/results?search_query=Warrior%20Kid%20Trailer"
-      },
-      {
-        "title": "Being Heumann",
-        "media": "film",
-        "genres": [
-          "Drama",
-          "Historie"
-        ],
-        "overview": "Kämpferisch, trotzig und entschlossen, sich nicht länger als Belastung behandeln zu lassen, verwandelt Judy Heumann ihre Empörung in eine Bewegung. 1977 senden sie und mehr als 100 Aktivistinnen und Aktivisten für die Rechte von Menschen mit Behinderung eine unmissverständliche Botschaft: Nicht wir sind kaputt, sondern das System!",
-        "date": "2026-11-06",
-        "poster": "https://images.justwatch.com/poster/355415060/s332/being-heumann.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Being%20Heumann%20Trailer"
       }
     ],
     "disney-plus": [
       {
-        "title": "Diario di una schiappa a Natale: Una vacanza da panico",
+        "title": "Gregs Tagebuch zu Weihnachten: Und tschüss!",
         "media": "film",
         "genres": [
           "Animation",
+          "Komödie",
           "Familie"
         ],
-        "overview": "Greg Heffley ist zurück und erlebt in „Gregs Tagebuch zu Weihnachten: Und tschüss!“ sein nächstes turbulentes Familienabenteuer zur Weihnachtszeit!\n\nUm dem bevorstehenden Feiertagsstress zu entkommen, beschließt Familie Heffley kurzerhand – sehr zu Gregs Missfallen –, dem ganzen Trubel den Rücken zu kehren und sich in einem All-inclusive-Resort auf einer tropischen Insel eine wohlverdiente Auszeit zu gönnen.\n\nDoch statt Sonne, Erholung und unbeschwertem Urlaubsvergnügen erwartet die Heffleys ein chaotisches Abenteuer, bei dem ein urkomisches Missgeschick das nächste jagt. Schon bald muss die Familie feststellen, dass das vermeintliche Inselparadies nicht immer hält, was es verspricht. Können die Heffleys ihren Urlaub noch retten, oder endet ihre Traumreise in einer einzigen Katastrophe?\n\nDer brandneue Animationsfilm basiert auf der weltweit erfolgreichen Buchreihe von Jeff Kinney. Regie führt Matt Danner („Gregs Tagebuch: Jetzt reicht’s!“), während Jeff Kinney selbst für das Drehbuch und die Produktion verantwortlich zeichnet.\n\nEinige Sequenzen enthalten Blitzlicht-Effekte, die sich auf lichtempfindliche Zuschauer auswirken können.",
+        "overview": "Greg Heffley (Stimme im Original: Jacob Isaac Peterson) und seine Familie verlassen angesichts des einsetzenden kalten Wetters und des normalerweise drohenden Weihnachtsstresses kurzerhand die Stadt. Zusammen entfliehen sie auf eben jene tropische Insel, auf der Susan und Frank einst ihre Flitterwochen verbracht hatten. Auf der Isla de Corales hoffen die Eltern, die dringend nötige Ruhe und Erholung zu finden und ein paar Tage im Paradies dürften nicht nur ihnen, sondern auch Greg und seinen Brüdern Rodrick und Manny guttun. Doch schon bald müssen die Heffleys feststellen, dass das Paradies nicht ganz so traumhaft ist, wie sie es sich erhofft hatten.",
         "date": "2026-12-04",
         "poster": "https://images.justwatch.com/poster/358366379/s332/egy-ropi-naploja-karacsony-lepjunk-le.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Diario%20di%20una%20schiappa%20a%20Natale%3A%20Una%20vacanza%20da%20panico%20Trailer"
+        "trailer": "https://www.youtube.com/results?search_query=Gregs%20Tagebuch%20zu%20Weihnachten%3A%20Und%20tsch%C3%BCss%21%20Trailer"
       },
       {
         "title": "Vienna Game",
@@ -94,7 +72,19 @@
         "trailer": "https://www.youtube.com/results?search_query=Vienna%20Game%20Trailer"
       }
     ],
-    "apple-tv-store": [],
+    "apple-tv-store": [
+      {
+        "title": "Into Black",
+        "media": "film",
+        "genres": [
+          "Thriller"
+        ],
+        "overview": "Amidst the chaos and destruction of the London Blitz, four women become trapped in an abandoned warehouse, where they must fight to survive against a murderous stranger known as The Blackout Ripper. Inspired by true events.",
+        "date": "2026-11-10",
+        "poster": "https://images.justwatch.com/poster/355142291/s332/into-black.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Into%20Black%20Trailer"
+      }
+    ],
     "youtube-premium": [],
     "curiosity-stream": [],
     "docsville": [],
