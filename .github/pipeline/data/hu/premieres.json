@@ -1,199 +1,210 @@
 {
-  "generated_at": "2026-11-30T22:27",
-  "window": "2026-11-30 .. 2026-12-15",
+  "generated_at": "2026-12-07T22:47",
+  "window": "2026-12-07 .. 2026-12-22",
   "days": 15,
   "regions": {
     "europe": {
       "items": [
         {
-          "title": "Unbroken in Fire",
+          "title": "The Debut",
+          "media": "film",
+          "genres": [
+            "Vígjáték",
+            "Dráma"
+          ],
+          "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
+          "date": "2026-12-10",
+          "poster": "https://images.justwatch.com/poster/356880686/s332/the-debut-2026.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=The%20Debut%20el%C5%91zetes"
+        },
+        {
+          "title": "The Healing",
           "media": "film",
           "genres": [
             "Dokumentum"
           ],
-          "overview": "What remains when war becomes everyday life? After more than 3 years of war, Darya returns to Kyiv to save her life's work - and meets 16-year-old Maja, who has learned to celebrate life in the midst of rockets, studies and activism.",
-          "date": "2026-12-01",
-          "poster": null,
-          "trailer": "https://www.youtube.com/results?search_query=Unbroken%20in%20Fire%20el%C5%91zetes"
+          "overview": "In 1999, doctoral student Ingmar Hoerr accidentally discovers revolutionary mRNA vaccine technology at the University of Tübingen, Germany—the same technology that would later protect millions from Covid-19. Despite initial ridicule from Nobel laureates and experts, Hoerr perseveres and founds his own company to develop the first vaccine based on mRNA technology. With the Covid-19 pandemic emerging in 2020, everything changes. Suddenly, governments and people around the world pin their hopes on the technology he invented, believing it could save the world. But when Hoerr is called to Berlin by the German government, fate intervenes and his focus shifts from saving humanity to saving himself.",
+          "date": "2026-12-10",
+          "poster": "https://images.justwatch.com/poster/355553861/s332/die-heilung-eine-geschichte-vom-weitermachen.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=The%20Healing%20el%C5%91zetes"
         },
         {
-          "title": "Behemoth!",
+          "title": "Scenario",
           "media": "film",
           "genres": [
-            "Dráma",
-            "Zene"
+            "Dokumentum"
           ],
-          "overview": "A tehetséges csellista, Alex Serian húsz év távollét után tér vissza szülővárosába, Los Angelesbe. Életét a zene egy mindent magával ragadó, szüntelenül áradó folyamként szelte át mindig is, és most olyan kalandok felé sodorja, amik örökre megváltoztatják őt.",
-          "date": "2026-12-02",
-          "poster": "https://images.justwatch.com/poster/354779690/s332/behemoth-2026.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Behemoth%21%20el%C5%91zetes"
+          "overview": "Altmark is located in the northern part of the German region of Saxony-Anhalt. This area of the country is sparsely populated and rural, and is mostly defined by agriculture and a rather frugal architecture reminiscent of that of the Hanseatic cities. It's here that an extensive military site was built in the 1930s. It is used as a training area for the German army and also includes a garrison town, in which parts of the military corps reside. The site covers a surface area of 323 square kilometres. It is the third-biggest military area in Germany and the most modern in Europe.",
+          "date": "2026-12-10",
+          "poster": "https://images.justwatch.com/poster/341444666/s332/szenario-2026.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Scenario%20el%C5%91zetes"
         },
         {
-          "title": "Der größte Wunsch",
+          "title": "December Evening",
           "media": "film",
           "genres": [
             "Dráma"
           ],
-          "overview": "",
-          "date": "2026-12-02",
-          "poster": null,
-          "trailer": "https://www.youtube.com/results?search_query=Der%20gr%C3%B6%C3%9Fte%20Wunsch%20el%C5%91zetes"
+          "overview": "Student Annika returns home for Christmas, but the anticipation of the family dinner is overshadowed by tensions: stepfather Thomas invites business partners, mother Monika is focused on sister Maya’s career, and uncle Detlef stirs things up with his comments. When Maya decides she’d rather celebrate with her boyfriend Barir, Annika covers for her with a lie.",
+          "date": "2026-12-10",
+          "poster": "https://images.justwatch.com/poster/337761485/s332/ein-abend-im-dezember-2026.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=December%20Evening%20el%C5%91zetes"
         },
         {
-          "title": "Music is a frame",
+          "title": "The Champs",
+          "media": "film",
+          "genres": [
+            "Vígjáték",
+            "Dráma"
+          ],
+          "overview": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.",
+          "date": "2026-12-15",
+          "poster": "https://images.justwatch.com/poster/358514364/s332/the-champs.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=The%20Champs%20el%C5%91zetes"
+        },
+        {
+          "title": "A Deadly Affair: The Pamela Smart Story",
+          "media": "film",
+          "genres": [
+            "Krimi",
+            "Dokumentum"
+          ],
+          "overview": "In 1991, Gregg Smart was shot dead in the New Hampshire home he shared with his wife, Pamela. Within months, Pamela and her teenage lover, Billy Flynn, stood accused of his murder. Dubbed the most hated woman in America, Pamela became the face of a trial that held the country transfixed.",
+          "date": "2026-12-16",
+          "poster": "https://images.justwatch.com/poster/358454594/s332/a-deadly-affair-the-pamela-smart-story.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=A%20Deadly%20Affair%3A%20The%20Pamela%20Smart%20Story%20el%C5%91zetes"
+        },
+        {
+          "title": "Hillswick: Beyond the Tides",
           "media": "film",
           "genres": [
             "Dokumentum"
           ],
-          "overview": "Ein Film über die Kunst des Zuhörens – und über einen Komponisten, der die Bühne des Musiktheaters radikal neu denkt. Der Trommler Manos Tsangaris entschied sich als Student für eine neue Art des Aktivismus: er wurde Komponist. In MUSIC IS A FRAME begleitet Barbara Lubich den Komponisten Manos Tsangaris an besondere Orte zwischen Wald, Opernhaus und U-Bahn-Station. Entstanden ist ein sensibles Porträt über Klang, Wahrnehmung und die kleinen Momente der Verwandlung.",
-          "date": "2026-12-03",
-          "poster": "https://images.justwatch.com/poster/356330649/s332/music-is-a-frame.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Music%20is%20a%20frame%20el%C5%91zetes"
-        },
-        {
-          "title": "Unholy Night",
-          "media": "film",
-          "genres": [
-            "Vígjáték",
-            "Horror"
-          ],
-          "overview": "The film centers on Gino, whose traditional Italian family Christmas Eve celebration descends into chaos when his deceased grandmother returns from the dead and embarks on a killing spree.  As more dead relatives begin appearing throughout the neighborhood, Gino must find a way to eliminate the holiday revenants and make it through the family gathering alive.",
-          "date": "2026-12-03",
-          "poster": "https://images.justwatch.com/poster/356794493/s332/unholy-night-2026.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Unholy%20Night%20el%C5%91zetes"
-        },
-        {
-          "title": "Fraggle Rock: Ünnepi ajándék",
-          "media": "film",
-          "genres": [
-            "Vígjáték",
-            "Családi",
-            "Zene"
-          ],
-          "overview": "Fraggle Rockban ünnepi időszak van, és Wembley alig várja, hogy az „Áhítat Kapitány” szerepében vidámságot teremtsen. Amikor azonban az ünnepi hangulat kezd elhalványulni, Wembley elindul, hogy kiderítse, mi is teszi igazán különlegessé ezt az időszakot.",
-          "date": "2026-12-03",
-          "poster": "https://images.justwatch.com/poster/356889291/s332/fraggle-rock-a-holiday-gift.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Fraggle%20Rock%3A%20%C3%9Cnnepi%20aj%C3%A1nd%C3%A9k%20el%C5%91zetes"
-        },
-        {
-          "title": "Landkrimi: Steirerbiest",
-          "media": "film",
-          "genres": [
-            "Krimi"
-          ],
-          "overview": "When a young man crashes his car with a stab wound, Chief Inspector Sascha Bergmann and Lena Herzog join forces to investigate. Their inquiries lead them to a house party at the home of the wealthy Fechter family, where siblings Antonia and Simon were celebrating in their parents' absence.",
-          "date": "2026-12-03",
+          "overview": "The remarkable story of Jan and Pete Bevington, founders of Hillswick Wildlife Sanctuary, whose lifelong dedication to protecting Shetland's marine wildlife is captured through the rehabilitation of Otto, an orphaned otter, in what became Jan's final rescue.",
+          "date": "2026-12-16",
           "poster": null,
-          "trailer": "https://www.youtube.com/results?search_query=Landkrimi%3A%20Steirerbiest%20el%C5%91zetes"
+          "trailer": "https://www.youtube.com/results?search_query=Hillswick%3A%20Beyond%20the%20Tides%20el%C5%91zetes"
         },
         {
-          "title": "Between 2 Families",
+          "title": "ONE LAST ADVENTURE - AKT 1",
           "media": "film",
           "genres": [
-            "Vígjáték"
+            "Akció",
+            "Dokumentum",
+            "Fantasy"
           ],
-          "overview": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
-          "date": "2026-12-03",
-          "poster": "https://images.justwatch.com/poster/355188997/s332/between-2-families.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Between%202%20Families%20el%C5%91zetes"
+          "overview": "In ONE LAST ADVENTURE, a group of teenagers suddenly finds themselves confronted with inexplicable phenomena. After returning from a trip together, they unexpectedly find themselves back in their familiar surroundings—yet nothing is as it used to be. Reality appears to be split into various parallel dimensions and timelines, revealing strange mysteries and life-altering changes.",
+          "date": "2026-12-18",
+          "poster": "https://images.justwatch.com/poster/355453539/s332/one-last-adventure-akt-1.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=ONE%20LAST%20ADVENTURE%20-%20AKT%201%20el%C5%91zetes"
         }
       ]
     },
     "hungary": {
-      "items": []
+      "items": [
+        {
+          "title": "Bosszúállók: Doctor Doom ébredése",
+          "media": "film",
+          "genres": [
+            "Akció",
+            "Thriller",
+            "Sci-Fi"
+          ],
+          "overview": "A szuperhősök ismét összefognak, hogy megmentsék a világot egy soha korábban nem látott fenyegetéssel szemben. A film főgonosza, Doktor Doom a MCU korábbi hősét alakító Robert Downey Jr..  (Gergo Horvath)R3",
+          "date": "2026-12-16",
+          "poster": "https://images.justwatch.com/poster/347465683/s332/avengers-the-kang-dynasty.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Bossz%C3%BA%C3%A1ll%C3%B3k%3A%20Doctor%20Doom%20%C3%A9bred%C3%A9se%20el%C5%91zetes"
+        }
+      ]
     },
     "usa": {
       "items": [
         {
-          "title": "The Renaissance of Oddity Todd",
+          "title": "TMZ Investigates: Presley Gerber",
           "media": "film",
           "genres": [
-            "Fantasy",
-            "Sci-Fi"
+            "Dokumentum"
           ],
-          "overview": "In a world ruled by the authoritarian World Collective, the secretive Sonus master the power of vibration. When a deeper evil emerges, only a Sonus with a cryptic past can save humanity from a dark reckoning.",
-          "date": "2026-12-01",
-          "poster": "https://images.justwatch.com/poster/354752021/s332/the-renaissance-of-oddity-todd.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=The%20Renaissance%20of%20Oddity%20Todd%20el%C5%91zetes"
+          "overview": "Presley Gerber sought help at a sober living facility—and died by morning. TMZ digs into his last hours, exposing a costly industry's troubling gaps in care, as a famous family grapples with unimaginable loss.",
+          "date": "2026-12-08",
+          "poster": null,
+          "trailer": "https://www.youtube.com/results?search_query=TMZ%20Investigates%3A%20Presley%20Gerber%20el%C5%91zetes"
         },
         {
-          "title": "Ari",
+          "title": "The Game Awards 2026",
+          "media": "film",
+          "genres": [],
+          "overview": "Celebrate the best and see what's next in video games, live from Peacock Theater in Los Angeles.",
+          "date": "2026-12-10",
+          "poster": "https://images.justwatch.com/poster/354452446/s332/the-game-awards-2026.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=The%20Game%20Awards%202026%20el%C5%91zetes"
+        },
+        {
+          "title": "The Debut",
+          "media": "film",
+          "genres": [
+            "Vígjáték",
+            "Dráma"
+          ],
+          "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
+          "date": "2026-12-10",
+          "poster": "https://images.justwatch.com/poster/356880686/s332/the-debut-2026.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=The%20Debut%20el%C5%91zetes"
+        },
+        {
+          "title": "The Price Is Right at Night: Live Holiday Special",
+          "media": "film",
+          "genres": [],
+          "overview": "Follows the live broadcast as host Drew Carey, announcer George Gray, models, and the production team race to keep the show on track while contestants play Plinko, Cliffhangers, Lucky Seven, and The Big Wheel.",
+          "date": "2026-12-13",
+          "poster": null,
+          "trailer": "https://www.youtube.com/results?search_query=The%20Price%20Is%20Right%20at%20Night%3A%20Live%20Holiday%20Special%20el%C5%91zetes"
+        },
+        {
+          "title": "THIS SYMPHONY MAY CONTAIN HOPE.",
+          "media": "film",
+          "genres": [
+            "Zene"
+          ],
+          "overview": "RAYE brings her acclaimed album THIS MUSIC MAY CONTAIN HOPE. to the big screen in a breathtaking orchestral experience filmed at London’s Royal Albert Hall. Joined by 117 musicians, she reimagines the album in a powerful four-act journey through love, loss, faith, joy and the complexities of being human. Blending cinematic grandeur with intimate, heartfelt moments, this extraordinary performance celebrates family, resilience and the healing power of music.",
+          "date": "2026-12-13",
+          "poster": "https://images.justwatch.com/poster/357688315/s332/this-symphony-may-contain-hope-2026.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=THIS%20SYMPHONY%20MAY%20CONTAIN%20HOPE.%20el%C5%91zetes"
+        },
+        {
+          "title": "Guido Magic",
+          "media": "film",
+          "genres": [
+            "Vígjáték"
+          ],
+          "overview": "",
+          "date": "2026-12-14",
+          "poster": null,
+          "trailer": "https://www.youtube.com/results?search_query=Guido%20Magic%20el%C5%91zetes"
+        },
+        {
+          "title": "The Needler",
+          "media": "film",
+          "genres": [
+            "Animáció",
+            "Krimi",
+            "Thriller"
+          ],
+          "overview": "A private detective investigates a series of robberies and discovers more than he bargained for.",
+          "date": "2026-12-14",
+          "poster": "https://images.justwatch.com/poster/358209702/s332/the-needler.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=The%20Needler%20el%C5%91zetes"
+        },
+        {
+          "title": "Jesus Saves the Prologue",
           "media": "film",
           "genres": [
             "Dráma"
           ],
-          "overview": "Right in the middle of a school inspector’s visit, Ari, a 27-year-old student teacher, collapses. Angry with him for being a failure, his father kicks him out of the house. Emotionally raw, and alone in the city, Ari reluctantly forces himself to rekindle his relationships with old friends. As his memories of the previous months successively ebb and flow, Ari discovers that other people aren’t doing as well as he imagined, and that perhaps he has been sleepwalking through his own life.",
-          "date": "2026-12-02",
-          "poster": "https://images.justwatch.com/poster/354771265/s332/ari.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Ari%20el%C5%91zetes"
-        },
-        {
-          "title": "Unholy Night",
-          "media": "film",
-          "genres": [
-            "Vígjáték",
-            "Horror"
-          ],
-          "overview": "The film centers on Gino, whose traditional Italian family Christmas Eve celebration descends into chaos when his deceased grandmother returns from the dead and embarks on a killing spree.  As more dead relatives begin appearing throughout the neighborhood, Gino must find a way to eliminate the holiday revenants and make it through the family gathering alive.",
-          "date": "2026-12-03",
-          "poster": "https://images.justwatch.com/poster/356794493/s332/unholy-night-2026.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Unholy%20Night%20el%C5%91zetes"
-        },
-        {
-          "title": "Fraggle Rock: Ünnepi ajándék",
-          "media": "film",
-          "genres": [
-            "Vígjáték",
-            "Családi",
-            "Zene"
-          ],
-          "overview": "Fraggle Rockban ünnepi időszak van, és Wembley alig várja, hogy az „Áhítat Kapitány” szerepében vidámságot teremtsen. Amikor azonban az ünnepi hangulat kezd elhalványulni, Wembley elindul, hogy kiderítse, mi is teszi igazán különlegessé ezt az időszakot.",
-          "date": "2026-12-03",
-          "poster": "https://images.justwatch.com/poster/356889291/s332/fraggle-rock-a-holiday-gift.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Fraggle%20Rock%3A%20%C3%9Cnnepi%20aj%C3%A1nd%C3%A9k%20el%C5%91zetes"
-        },
-        {
-          "title": "TPC Best of the Year 2026",
-          "media": "film",
-          "genres": [],
-          "overview": "Here are the best picks of pet videos that left you in splits in 2026.",
-          "date": "2026-12-05",
-          "poster": "https://images.justwatch.com/poster/357756850/s332/tpc-best-of-the-year-2026.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=TPC%20Best%20of%20the%20Year%202026%20el%C5%91zetes"
-        },
-        {
-          "title": "The Toymaker's Christmas Romance",
-          "media": "film",
-          "genres": [
-            "Romantikus"
-          ],
           "overview": "",
-          "date": "2026-12-05",
+          "date": "2026-12-15",
           "poster": null,
-          "trailer": "https://www.youtube.com/results?search_query=The%20Toymaker%27s%20Christmas%20Romance%20el%C5%91zetes"
-        },
-        {
-          "title": "André Rieu's 2026 Christmas Concert: Let It Snow",
-          "media": "film",
-          "genres": [
-            "Zene"
-          ],
-          "overview": "Andre Rieu's annual concert celebrating the magic of Christmas.",
-          "date": "2026-12-05",
-          "poster": "https://images.justwatch.com/poster/354989356/s332/andre-rieus-2026-christmas-concert-let-it-snow.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Andr%C3%A9%20Rieu%27s%202026%20Christmas%20Concert%3A%20Let%20It%20Snow%20el%C5%91zetes"
-        },
-        {
-          "title": "Yes, Santa",
-          "media": "film",
-          "genres": [
-            "Vígjáték",
-            "Romantikus"
-          ],
-          "overview": "When stressed-out single mom Dorothy falls under a magical holiday curse that forces her to say “yes” to every Christmas request, she’s thrown into a whirlwind of festive chaos. But with the help of her cheerful (and handsome) neighbor Walter, she just might rediscover the joy of the season.",
-          "date": "2026-12-07",
-          "poster": "https://images.justwatch.com/poster/356304329/s332/yes-santa.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Yes%2C%20Santa%20el%C5%91zetes"
+          "trailer": "https://www.youtube.com/results?search_query=Jesus%20Saves%20the%20Prologue%20el%C5%91zetes"
         }
       ]
     }
