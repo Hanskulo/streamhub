@@ -1,9 +1,32 @@
 {
-  "generated_at": "2026-12-07T22:48",
-  "week": "2026-12-07",
+  "generated_at": "2026-12-10T00:02",
+  "week": "2026-12-10",
   "by_provider": {
-    "netflix": [],
+    "netflix": [
+      {
+        "title": "Nate Bargatze: Good for Nathan",
+        "media": "film",
+        "genres": [
+          "Comedy"
+        ],
+        "overview": "Nate Bargatze takes the stage in Fort Worth, Texas to provide self-effacing, good clean, non controversial humor in his Tennessee style.",
+        "date": "2026-11-24",
+        "poster": "https://images.justwatch.com/poster/356938960/s332/nate-bargatze-good-for-nathan.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Nate%20Bargatze%3A%20Good%20for%20Nathan%20trailer"
+      }
+    ],
     "amazon-prime-video": [
+      {
+        "title": "Alan Carr's Great Big Bucket List",
+        "media": "sorozat",
+        "genres": [
+          "Reality"
+        ],
+        "overview": "This series sees Alan and some of his comic friends embark on an international mission to road-test classic 'bucket list' experiences, determining which of them are truly 'try before you die' — and which should never be spoken of again…",
+        "date": "2026-11-27",
+        "poster": "https://images.justwatch.com/poster/357154286/s332/alan-carrs-great-big-bucket-list.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Alan%20Carr%27s%20Great%20Big%20Bucket%20List%20trailer"
+      },
       {
         "title": "Clashing Through the Snow",
         "media": "film",
@@ -23,7 +46,8 @@
         "media": "film",
         "genres": [
           "Comedy",
-          "Family"
+          "Family",
+          "Music"
         ],
         "overview": "It's the holiday season in Fraggle Rock, and Wembley can't wait to spread cheer as the Spirit Captain. But when the festive spirit starts fading, Wembley sets out to discover what truly makes the season special.",
         "date": "2026-12-03",
@@ -73,6 +97,18 @@
       }
     ],
     "apple-tv-store": [
+      {
+        "title": "Into the Unknown",
+        "media": "film",
+        "genres": [
+          "Action",
+          "Documentary"
+        ],
+        "overview": "From Executive Producer Steve Buscemi, Into The Unknown follows paramedics on the front lines of emergency medicine. Over one unforgettable year, these first responders race from homes and highways to hospitals and disaster zones, confronting life-or-death decisions, lasting trauma, and the extraordinary emotional cost of saving strangers while struggling to care for themselves.",
+        "date": "2026-12-04",
+        "poster": "https://images.justwatch.com/poster/354542815/s332/into-the-unknown-2026.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Into%20the%20Unknown%20trailer"
+      },
       {
         "title": "Into Black",
         "media": "film",
