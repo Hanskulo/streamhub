@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T00:01",
-  "week": "2026-12-10",
+  "generated_at": "2026-12-12T02:24",
+  "week": "2026-12-12",
   "by_provider": {
     "netflix": [
       {
@@ -26,21 +26,20 @@
         "date": "2026-11-27",
         "poster": "https://images.justwatch.com/poster/357154286/s332/alan-carrs-great-big-bucket-list.jpg",
         "trailer": "https://www.youtube.com/results?search_query=Alan%20Carr%27s%20Great%20Big%20Bucket%20List%20el%C5%91zetes"
-      },
-      {
-        "title": "Szerelem kerülőúton",
-        "media": "film",
-        "genres": [
-          "Vígjáték",
-          "Romantikus"
-        ],
-        "overview": "Két rivális könyvszerkesztő, Ryan Mitchell és Hannah Hendricks járatát törlik, így kénytelenek közösen kocsit bérelni, hogy eljussanak New Yorkba, ahol mindkettejüket olyan megállapodások várják, amelyek megmenthetik a karrierjüket. Az útjukat övező galibák és kisvárosi kitérők során az ünnepi hangulat átváltoztatja a versengésüket valami váratlanná.",
-        "date": "2026-11-11",
-        "poster": "https://images.justwatch.com/poster/357719880/s332/szerelem-kerulouton.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Szerelem%20ker%C3%BCl%C5%91%C3%BAton%20el%C5%91zetes"
       }
     ],
     "apple-tv": [
+      {
+        "title": "Timberlake",
+        "media": "sorozat",
+        "genres": [
+          "Dokumentum"
+        ],
+        "overview": "A páratlan siker és a nyilvánosság figyelmének 30 éve után Justin Timberlake végignéz az életén, szembesül a drámákkal, szenzációkkal és azzal, milyen ára van, ha soha nem lassít.",
+        "date": "2026-12-10",
+        "poster": "https://images.justwatch.com/poster/358230452/s332/timberlake.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Timberlake%20el%C5%91zetes"
+      },
       {
         "title": "Fraggle Rock: Ünnepi ajándék",
         "media": "film",
@@ -108,17 +107,6 @@
         "date": "2026-12-04",
         "poster": "https://images.justwatch.com/poster/354542815/s332/into-the-unknown-2026.jpg",
         "trailer": "https://www.youtube.com/results?search_query=Into%20the%20Unknown%20el%C5%91zetes"
-      },
-      {
-        "title": "Into Black",
-        "media": "film",
-        "genres": [
-          "Thriller"
-        ],
-        "overview": "Amidst the chaos and destruction of the London Blitz, four women become trapped in an abandoned warehouse, where they must fight to survive against a murderous stranger known as The Blackout Ripper. Inspired by true events.",
-        "date": "2026-11-10",
-        "poster": "https://images.justwatch.com/poster/355142291/s332/into-black.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Into%20Black%20el%C5%91zetes"
       }
     ],
     "youtube-premium": [],

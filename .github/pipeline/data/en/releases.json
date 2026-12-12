@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T00:02",
-  "week": "2026-12-10",
+  "generated_at": "2026-12-12T02:25",
+  "week": "2026-12-12",
   "by_provider": {
     "netflix": [
       {
@@ -26,21 +26,20 @@
         "date": "2026-11-27",
         "poster": "https://images.justwatch.com/poster/357154286/s332/alan-carrs-great-big-bucket-list.jpg",
         "trailer": "https://www.youtube.com/results?search_query=Alan%20Carr%27s%20Great%20Big%20Bucket%20List%20trailer"
-      },
-      {
-        "title": "Clashing Through the Snow",
-        "media": "film",
-        "genres": [
-          "Comedy",
-          "Romance"
-        ],
-        "overview": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected.",
-        "date": "2026-11-11",
-        "poster": "https://images.justwatch.com/poster/356845971/s332/szerelem-kerulouton.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Clashing%20Through%20the%20Snow%20trailer"
       }
     ],
     "apple-tv": [
+      {
+        "title": "Timberlake",
+        "media": "sorozat",
+        "genres": [
+          "Documentary"
+        ],
+        "overview": "After 30 years of unparalleled success and relentless scrutiny, Justin Timberlake looks at his life today and reckons with the drama, the headlines, and the cost of never slowing down.",
+        "date": "2026-12-10",
+        "poster": "https://images.justwatch.com/poster/358230452/s332/timberlake.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Timberlake%20trailer"
+      },
       {
         "title": "Fraggle Rock: A Holiday Gift",
         "media": "film",
@@ -108,17 +107,6 @@
         "date": "2026-12-04",
         "poster": "https://images.justwatch.com/poster/354542815/s332/into-the-unknown-2026.jpg",
         "trailer": "https://www.youtube.com/results?search_query=Into%20the%20Unknown%20trailer"
-      },
-      {
-        "title": "Into Black",
-        "media": "film",
-        "genres": [
-          "Thriller"
-        ],
-        "overview": "Amidst the chaos and destruction of the London Blitz, four women become trapped in an abandoned warehouse, where they must fight to survive against a murderous stranger known as The Blackout Ripper. Inspired by true events.",
-        "date": "2026-11-10",
-        "poster": "https://images.justwatch.com/poster/355142291/s332/into-black.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Into%20Black%20trailer"
       }
     ],
     "youtube-premium": [],
