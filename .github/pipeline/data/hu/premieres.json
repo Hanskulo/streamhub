@@ -1,55 +1,10 @@
 {
-  "generated_at": "2026-12-07T22:47",
-  "window": "2026-12-07 .. 2026-12-22",
+  "generated_at": "2026-12-15T06:32",
+  "window": "2026-12-15 .. 2026-12-30",
   "days": 15,
   "regions": {
     "europe": {
       "items": [
-        {
-          "title": "The Debut",
-          "media": "film",
-          "genres": [
-            "Vígjáték",
-            "Dráma"
-          ],
-          "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
-          "date": "2026-12-10",
-          "poster": "https://images.justwatch.com/poster/356880686/s332/the-debut-2026.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=The%20Debut%20el%C5%91zetes"
-        },
-        {
-          "title": "The Healing",
-          "media": "film",
-          "genres": [
-            "Dokumentum"
-          ],
-          "overview": "In 1999, doctoral student Ingmar Hoerr accidentally discovers revolutionary mRNA vaccine technology at the University of Tübingen, Germany—the same technology that would later protect millions from Covid-19. Despite initial ridicule from Nobel laureates and experts, Hoerr perseveres and founds his own company to develop the first vaccine based on mRNA technology. With the Covid-19 pandemic emerging in 2020, everything changes. Suddenly, governments and people around the world pin their hopes on the technology he invented, believing it could save the world. But when Hoerr is called to Berlin by the German government, fate intervenes and his focus shifts from saving humanity to saving himself.",
-          "date": "2026-12-10",
-          "poster": "https://images.justwatch.com/poster/355553861/s332/die-heilung-eine-geschichte-vom-weitermachen.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=The%20Healing%20el%C5%91zetes"
-        },
-        {
-          "title": "Scenario",
-          "media": "film",
-          "genres": [
-            "Dokumentum"
-          ],
-          "overview": "Altmark is located in the northern part of the German region of Saxony-Anhalt. This area of the country is sparsely populated and rural, and is mostly defined by agriculture and a rather frugal architecture reminiscent of that of the Hanseatic cities. It's here that an extensive military site was built in the 1930s. It is used as a training area for the German army and also includes a garrison town, in which parts of the military corps reside. The site covers a surface area of 323 square kilometres. It is the third-biggest military area in Germany and the most modern in Europe.",
-          "date": "2026-12-10",
-          "poster": "https://images.justwatch.com/poster/341444666/s332/szenario-2026.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Scenario%20el%C5%91zetes"
-        },
-        {
-          "title": "December Evening",
-          "media": "film",
-          "genres": [
-            "Dráma"
-          ],
-          "overview": "Student Annika returns home for Christmas, but the anticipation of the family dinner is overshadowed by tensions: stepfather Thomas invites business partners, mother Monika is focused on sister Maya’s career, and uncle Detlef stirs things up with his comments. When Maya decides she’d rather celebrate with her boyfriend Barir, Annika covers for her with a lie.",
-          "date": "2026-12-10",
-          "poster": "https://images.justwatch.com/poster/337761485/s332/ein-abend-im-dezember-2026.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=December%20Evening%20el%C5%91zetes"
-        },
         {
           "title": "The Champs",
           "media": "film",
@@ -97,6 +52,54 @@
           "date": "2026-12-18",
           "poster": "https://images.justwatch.com/poster/355453539/s332/one-last-adventure-akt-1.jpg",
           "trailer": "https://www.youtube.com/results?search_query=ONE%20LAST%20ADVENTURE%20-%20AKT%201%20el%C5%91zetes"
+        },
+        {
+          "title": "Untold: One Giant Upset",
+          "media": "film",
+          "genres": [
+            "Dokumentum"
+          ],
+          "overview": "Follows the greatest upset in Super Bowl history: the New York Giants' 2008 championship win over the undefeated New England Patriots. Well, undefeated no longer.",
+          "date": "2026-12-21",
+          "poster": "https://images.justwatch.com/poster/358310244/s332/untold-one-giant-upset.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Untold%3A%20One%20Giant%20Upset%20el%C5%91zetes"
+        },
+        {
+          "title": "Angry Birds 3: A Film",
+          "media": "film",
+          "genres": [
+            "Akció",
+            "Animáció",
+            "Vígjáték"
+          ],
+          "overview": "Egy igen mérges madár élete legnagyobb kihívásával néz szembe. Miközben megpróbálja túlélni az apaságot, egyúttal a világot is megmenti!.",
+          "date": "2026-12-21",
+          "poster": "https://images.justwatch.com/poster/346734150/s332/the-angry-birds-movie-3.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Angry%20Birds%203%3A%20A%20Film%20el%C5%91zetes"
+        },
+        {
+          "title": "Roma Elastica",
+          "media": "film",
+          "genres": [
+            "Vígjáték",
+            "Dráma",
+            "Fantasy"
+          ],
+          "overview": "In 1982, an actress on the verge of collapse goes to Rome to shoot what may be her last film.",
+          "date": "2026-12-23",
+          "poster": "https://images.justwatch.com/poster/347710171/s332/roma-elastica.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Roma%20Elastica%20el%C5%91zetes"
+        },
+        {
+          "title": "O du fröhliche - Deutschland singt!",
+          "media": "film",
+          "genres": [
+            "Zene"
+          ],
+          "overview": "",
+          "date": "2026-12-23",
+          "poster": null,
+          "trailer": "https://www.youtube.com/results?search_query=O%20du%20fr%C3%B6hliche%20-%20Deutschland%20singt%21%20el%C5%91zetes"
         }
       ]
     },
@@ -111,7 +114,7 @@
             "Sci-Fi"
           ],
           "overview": "A szuperhősök ismét összefognak, hogy megmentsék a világot egy soha korábban nem látott fenyegetéssel szemben. A film főgonosza, Doktor Doom a MCU korábbi hősét alakító Robert Downey Jr..  (Gergo Horvath)R3",
-          "date": "2026-12-16",
+          "date": "2026-12-15",
           "poster": "https://images.justwatch.com/poster/347465683/s332/avengers-the-kang-dynasty.jpg",
           "trailer": "https://www.youtube.com/results?search_query=Bossz%C3%BA%C3%A1ll%C3%B3k%3A%20Doctor%20Doom%20%C3%A9bred%C3%A9se%20el%C5%91zetes"
         }
@@ -120,80 +123,16 @@
     "usa": {
       "items": [
         {
-          "title": "TMZ Investigates: Presley Gerber",
-          "media": "film",
-          "genres": [
-            "Dokumentum"
-          ],
-          "overview": "Presley Gerber sought help at a sober living facility—and died by morning. TMZ digs into his last hours, exposing a costly industry's troubling gaps in care, as a famous family grapples with unimaginable loss.",
-          "date": "2026-12-08",
-          "poster": null,
-          "trailer": "https://www.youtube.com/results?search_query=TMZ%20Investigates%3A%20Presley%20Gerber%20el%C5%91zetes"
-        },
-        {
-          "title": "The Game Awards 2026",
-          "media": "film",
-          "genres": [],
-          "overview": "Celebrate the best and see what's next in video games, live from Peacock Theater in Los Angeles.",
-          "date": "2026-12-10",
-          "poster": "https://images.justwatch.com/poster/354452446/s332/the-game-awards-2026.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=The%20Game%20Awards%202026%20el%C5%91zetes"
-        },
-        {
-          "title": "The Debut",
+          "title": "Igazi bajnokok",
           "media": "film",
           "genres": [
             "Vígjáték",
-            "Dráma"
+            "Sport"
           ],
-          "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
-          "date": "2026-12-10",
-          "poster": "https://images.justwatch.com/poster/356880686/s332/the-debut-2026.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=The%20Debut%20el%C5%91zetes"
-        },
-        {
-          "title": "The Price Is Right at Night: Live Holiday Special",
-          "media": "film",
-          "genres": [],
-          "overview": "Follows the live broadcast as host Drew Carey, announcer George Gray, models, and the production team race to keep the show on track while contestants play Plinko, Cliffhangers, Lucky Seven, and The Big Wheel.",
-          "date": "2026-12-13",
-          "poster": null,
-          "trailer": "https://www.youtube.com/results?search_query=The%20Price%20Is%20Right%20at%20Night%3A%20Live%20Holiday%20Special%20el%C5%91zetes"
-        },
-        {
-          "title": "THIS SYMPHONY MAY CONTAIN HOPE.",
-          "media": "film",
-          "genres": [
-            "Zene"
-          ],
-          "overview": "RAYE brings her acclaimed album THIS MUSIC MAY CONTAIN HOPE. to the big screen in a breathtaking orchestral experience filmed at London’s Royal Albert Hall. Joined by 117 musicians, she reimagines the album in a powerful four-act journey through love, loss, faith, joy and the complexities of being human. Blending cinematic grandeur with intimate, heartfelt moments, this extraordinary performance celebrates family, resilience and the healing power of music.",
-          "date": "2026-12-13",
-          "poster": "https://images.justwatch.com/poster/357688315/s332/this-symphony-may-contain-hope-2026.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=THIS%20SYMPHONY%20MAY%20CONTAIN%20HOPE.%20el%C5%91zetes"
-        },
-        {
-          "title": "Guido Magic",
-          "media": "film",
-          "genres": [
-            "Vígjáték"
-          ],
-          "overview": "",
-          "date": "2026-12-14",
-          "poster": null,
-          "trailer": "https://www.youtube.com/results?search_query=Guido%20Magic%20el%C5%91zetes"
-        },
-        {
-          "title": "The Needler",
-          "media": "film",
-          "genres": [
-            "Animáció",
-            "Krimi",
-            "Thriller"
-          ],
-          "overview": "A private detective investigates a series of robberies and discovers more than he bargained for.",
-          "date": "2026-12-14",
-          "poster": "https://images.justwatch.com/poster/358209702/s332/the-needler.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=The%20Needler%20el%C5%91zetes"
+          "overview": "A basketball coach in legal trouble is forced to do community service by coaching a basketball team made up of young neurodivergent people at a parish in the province of Bologna.",
+          "date": "2026-12-15",
+          "poster": "https://images.justwatch.com/poster/358148074/s332/campioni.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Igazi%20bajnokok%20el%C5%91zetes"
         },
         {
           "title": "Jesus Saves the Prologue",
@@ -205,6 +144,75 @@
           "date": "2026-12-15",
           "poster": null,
           "trailer": "https://www.youtube.com/results?search_query=Jesus%20Saves%20the%20Prologue%20el%C5%91zetes"
+        },
+        {
+          "title": "Blue Ambrosia",
+          "media": "film",
+          "genres": [
+            "Dráma",
+            "Fantasy"
+          ],
+          "overview": "A cinematic dream-poem in which a woman explores a liminal dream-like landscape in a subconscious state. Various motifs are encountered - there are bees, a tree, a white raven, and a unicorn present.",
+          "date": "2026-12-17",
+          "poster": "https://images.justwatch.com/poster/359052244/s332/blue-ambrosia.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Blue%20Ambrosia%20el%C5%91zetes"
+        },
+        {
+          "title": "Untitled Time Travel Project - Part One",
+          "media": "film",
+          "genres": [
+            "Vígjáték",
+            "Sci-Fi"
+          ],
+          "overview": "After a masked killer murders them, friends Zach and Evan, now ghosts, build a time machine in an attempt to stop their deaths from ever happening.",
+          "date": "2026-12-18",
+          "poster": "https://images.justwatch.com/poster/355693857/s332/untitled-time-travel-project.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Untitled%20Time%20Travel%20Project%20-%20Part%20One%20el%C5%91zetes"
+        },
+        {
+          "title": "Found You",
+          "media": "film",
+          "genres": [
+            "Thriller"
+          ],
+          "overview": "After accidentally killing her abusive husband and hiding his body, a woman starts a fragile new romance, only for her past to come back to haunt her.",
+          "date": "2026-12-18",
+          "poster": null,
+          "trailer": "https://www.youtube.com/results?search_query=Found%20You%20el%C5%91zetes"
+        },
+        {
+          "title": "Romantic Homicide? The D4VD Case",
+          "media": "film",
+          "genres": [
+            "Dokumentum"
+          ],
+          "overview": "A documentary examines the investigation into the death of 14-year-old Celeste Rivas Hernandez after her remains are discovered in a Tesla connected to music star D4vd.",
+          "date": "2026-12-18",
+          "poster": null,
+          "trailer": "https://www.youtube.com/results?search_query=Romantic%20Homicide%3F%20The%20D4VD%20Case%20el%C5%91zetes"
+        },
+        {
+          "title": "The Alice Paradox",
+          "media": "film",
+          "genres": [
+            "Thriller",
+            "Sci-Fi"
+          ],
+          "overview": "Brilliant physicist Alice travels through a wormhole into an alternate past, encountering different versions of herself and lab partner Bob in a collectivist Cold War world, forcing her to confront life choices and questions of identity.",
+          "date": "2026-12-18",
+          "poster": null,
+          "trailer": "https://www.youtube.com/results?search_query=The%20Alice%20Paradox%20el%C5%91zetes"
+        },
+        {
+          "title": "Christmas Wrapped in Love",
+          "media": "film",
+          "genres": [
+            "Romantikus"
+          ],
+          "overview": "Natasha Lloyd has built a unique business helping clients locate thoughtful, one-of-a-kind gifts for the people they love. When overworked surgeon Ryan Bartlett finds himself tasked with purchasing meaningful Christmas gifts for his entire family, he hires Natasha for help. To uncover the perfect presents, Natasha agrees to pose as Ryan’s girlfriend and spend the holiday season getting to know his family. What begins as a professional arrangement soon becomes something much more as Natasha discovers the true meaning of family, belonging, and love at Christmas.",
+          "date": "2026-12-19",
+          "poster": "https://images.justwatch.com/poster/359022366/s332/christmas-wrapped-in-love.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Christmas%20Wrapped%20in%20Love%20el%C5%91zetes"
         }
       ]
     }

@@ -1,55 +1,10 @@
 {
-  "generated_at": "2026-12-07T22:47",
-  "window": "2026-12-07 .. 2026-12-22",
+  "generated_at": "2026-12-15T06:32",
+  "window": "2026-12-15 .. 2026-12-30",
   "days": 15,
   "regions": {
     "europe": {
       "items": [
-        {
-          "title": "Das Debüt - Ihr großer Auftritt",
-          "media": "film",
-          "genres": [
-            "Komödie",
-            "Drama"
-          ],
-          "overview": "Als Mona Friedman eine kleine Nebenrolle an einem kleinen Laientheater erhält, wandelt sie sich von einer schüchternen, unauffälligen Hausfrau zu einer fanatischen Method-Schauspielerin, die zu allem bereit ist, um die künstlerische Integrität ihrer kleinen Rolle zu wahren – selbst wenn das bedeutet, einen Kleinkrieg gegen den herrischen Regisseur des Stücks zu führen.",
-          "date": "2026-12-10",
-          "poster": "https://images.justwatch.com/poster/356880686/s332/the-debut-2026.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Das%20Deb%C3%BCt%20-%20Ihr%20gro%C3%9Fer%20Auftritt%20Trailer"
-        },
-        {
-          "title": "Die Heilung – Eine Geschichte vom Weitermachen",
-          "media": "film",
-          "genres": [
-            "Dokumentation"
-          ],
-          "overview": "Als der junge Wissenschaftler Ingmar Hoerr Ende der 1990er Jahre zufällig die mRNA-Technologie entdeckt, glaubt niemand an seine Vision. Jahre später steht er kurz davor, mit seiner Idee die Welt zu verändern – bis eine plötzliche Hirnblutung ihn ins Koma reißt. Als Hoerr wieder erwacht, ist nichts mehr wie zuvor: Statt die Welt zu retten, muss er lernen, sich selbst neu zu finden",
-          "date": "2026-12-10",
-          "poster": "https://images.justwatch.com/poster/355553861/s332/die-heilung-eine-geschichte-vom-weitermachen.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Die%20Heilung%20%E2%80%93%20Eine%20Geschichte%20vom%20Weitermachen%20Trailer"
-        },
-        {
-          "title": "Szenario",
-          "media": "film",
-          "genres": [
-            "Dokumentation"
-          ],
-          "overview": "Soldaten trainieren den Häuserkampf in der größten militärischen Übungsstadt Europas – mitten in Deutschland. Junge Rekruten besichtigen Granaten aus dem Zweiten Weltkrieg. Touristen probieren Waffen aus. Ein Schützengraben wird gebaut. Vergangenheit und Zukunft des Krieges prallen auf einem deutschen Truppenübungsplatz aufeinander. Marie Wilke drehte den Dokumentarfilm „Szenario“ während des Jahres 2024 auf dem Truppenübungsplatz Altmark in Sachsen-Anhalt. Dort befindet sich die zentrale Ausbildungsstätte des deutschen Heeres.",
-          "date": "2026-12-10",
-          "poster": "https://images.justwatch.com/poster/341644601/s332/szenario-2026.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Szenario%20Trailer"
-        },
-        {
-          "title": "Ein Abend im Dezember",
-          "media": "film",
-          "genres": [
-            "Drama"
-          ],
-          "overview": "Die Nachricht über einen Terroranschlag in einer Bar, in der sich möglicherweise die jüngste Tochter einer Familie aufgehalten hat, stürzt deren fröhliches Adventsdinner in einen zermürbenden Abend aus Angst, Schuld undRachegedanken",
-          "date": "2026-12-10",
-          "poster": "https://images.justwatch.com/poster/337761485/s332/ein-abend-im-dezember-2026.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Ein%20Abend%20im%20Dezember%20Trailer"
-        },
         {
           "title": "The Champs",
           "media": "film",
@@ -75,7 +30,7 @@
           "trailer": "https://www.youtube.com/results?search_query=A%20Deadly%20Affair%3A%20The%20Pamela%20Smart%20Story%20Trailer"
         },
         {
-          "title": "Hillswick: Beyond the Tides",
+          "title": "Shetlandinseln: Ein wildes Vermächtnis",
           "media": "film",
           "genres": [
             "Dokumentation"
@@ -83,7 +38,7 @@
           "overview": "The remarkable story of Jan and Pete Bevington, founders of Hillswick Wildlife Sanctuary, whose lifelong dedication to protecting Shetland's marine wildlife is captured through the rehabilitation of Otto, an orphaned otter, in what became Jan's final rescue.",
           "date": "2026-12-16",
           "poster": null,
-          "trailer": "https://www.youtube.com/results?search_query=Hillswick%3A%20Beyond%20the%20Tides%20Trailer"
+          "trailer": "https://www.youtube.com/results?search_query=Shetlandinseln%3A%20Ein%20wildes%20Verm%C3%A4chtnis%20Trailer"
         },
         {
           "title": "ONE LAST ADVENTURE - AKT 1",
@@ -97,6 +52,54 @@
           "date": "2026-12-18",
           "poster": "https://images.justwatch.com/poster/355453539/s332/one-last-adventure-akt-1.jpg",
           "trailer": "https://www.youtube.com/results?search_query=ONE%20LAST%20ADVENTURE%20-%20AKT%201%20Trailer"
+        },
+        {
+          "title": "Untold: One Giant Upset",
+          "media": "film",
+          "genres": [
+            "Dokumentation"
+          ],
+          "overview": "Follows the greatest upset in Super Bowl history: the New York Giants' 2008 championship win over the undefeated New England Patriots. Well, undefeated no longer.",
+          "date": "2026-12-21",
+          "poster": "https://images.justwatch.com/poster/358310244/s332/untold-one-giant-upset.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Untold%3A%20One%20Giant%20Upset%20Trailer"
+        },
+        {
+          "title": "Angry Birds 3: Der Film",
+          "media": "film",
+          "genres": [
+            "Action",
+            "Animation",
+            "Komödie"
+          ],
+          "overview": "Red steht vor seiner bisher größten Herausforderung: das Vaterdasein zu überstehen – und gleichzeitig die Welt zu retten.",
+          "date": "2026-12-21",
+          "poster": "https://images.justwatch.com/poster/358988823/s332/the-angry-birds-movie-3.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Angry%20Birds%203%3A%20Der%20Film%20Trailer"
+        },
+        {
+          "title": "Roma elastica",
+          "media": "film",
+          "genres": [
+            "Komödie",
+            "Drama",
+            "Fantasy"
+          ],
+          "overview": "In 1982, an actress on the verge of collapse goes to Rome to shoot what may be her last film.",
+          "date": "2026-12-23",
+          "poster": "https://images.justwatch.com/poster/347710171/s332/roma-elastica.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Roma%20elastica%20Trailer"
+        },
+        {
+          "title": "O du fröhliche - Deutschland singt!",
+          "media": "film",
+          "genres": [
+            "Musik"
+          ],
+          "overview": "",
+          "date": "2026-12-23",
+          "poster": null,
+          "trailer": "https://www.youtube.com/results?search_query=O%20du%20fr%C3%B6hliche%20-%20Deutschland%20singt%21%20Trailer"
         }
       ]
     },
@@ -111,7 +114,7 @@
             "Sci-Fi"
           ],
           "overview": "Geliebte Helden aus drei unterschiedlichen Universen befinden sich auf einem tödlichen Kollisionskurs und sehen sich einer existenziellen Bedrohung gegenüber, wie sie sie noch nie zuvor erlebt haben.",
-          "date": "2026-12-16",
+          "date": "2026-12-15",
           "poster": "https://images.justwatch.com/poster/358420472/s332/avengers-the-kang-dynasty.jpg",
           "trailer": "https://www.youtube.com/results?search_query=Avengers%3A%20Doomsday%20Trailer"
         }
@@ -120,80 +123,16 @@
     "usa": {
       "items": [
         {
-          "title": "TMZ Investigates: Presley Gerber",
-          "media": "film",
-          "genres": [
-            "Dokumentation"
-          ],
-          "overview": "Presley Gerber sought help at a sober living facility—and died by morning. TMZ digs into his last hours, exposing a costly industry's troubling gaps in care, as a famous family grapples with unimaginable loss.",
-          "date": "2026-12-08",
-          "poster": null,
-          "trailer": "https://www.youtube.com/results?search_query=TMZ%20Investigates%3A%20Presley%20Gerber%20Trailer"
-        },
-        {
-          "title": "The Game Awards 2026",
-          "media": "film",
-          "genres": [],
-          "overview": "Celebrate the best and see what's next in video games, live from Peacock Theater in Los Angeles.",
-          "date": "2026-12-10",
-          "poster": "https://images.justwatch.com/poster/354452446/s332/the-game-awards-2026.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=The%20Game%20Awards%202026%20Trailer"
-        },
-        {
-          "title": "Das Debüt - Ihr großer Auftritt",
+          "title": "Campioni",
           "media": "film",
           "genres": [
             "Komödie",
-            "Drama"
+            "Sport"
           ],
-          "overview": "Als Mona Friedman eine kleine Nebenrolle an einem kleinen Laientheater erhält, wandelt sie sich von einer schüchternen, unauffälligen Hausfrau zu einer fanatischen Method-Schauspielerin, die zu allem bereit ist, um die künstlerische Integrität ihrer kleinen Rolle zu wahren – selbst wenn das bedeutet, einen Kleinkrieg gegen den herrischen Regisseur des Stücks zu führen.",
-          "date": "2026-12-10",
-          "poster": "https://images.justwatch.com/poster/356880686/s332/the-debut-2026.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Das%20Deb%C3%BCt%20-%20Ihr%20gro%C3%9Fer%20Auftritt%20Trailer"
-        },
-        {
-          "title": "The Price Is Right at Night: Live Holiday Special",
-          "media": "film",
-          "genres": [],
-          "overview": "Follows the live broadcast as host Drew Carey, announcer George Gray, models, and the production team race to keep the show on track while contestants play Plinko, Cliffhangers, Lucky Seven, and The Big Wheel.",
-          "date": "2026-12-13",
-          "poster": null,
-          "trailer": "https://www.youtube.com/results?search_query=The%20Price%20Is%20Right%20at%20Night%3A%20Live%20Holiday%20Special%20Trailer"
-        },
-        {
-          "title": "THIS SYMPHONY MAY CONTAIN HOPE.",
-          "media": "film",
-          "genres": [
-            "Musik"
-          ],
-          "overview": "RAYE brings her acclaimed album THIS MUSIC MAY CONTAIN HOPE. to the big screen in a breathtaking orchestral experience filmed at London’s Royal Albert Hall. Joined by 117 musicians, she reimagines the album in a powerful four-act journey through love, loss, faith, joy and the complexities of being human. Blending cinematic grandeur with intimate, heartfelt moments, this extraordinary performance celebrates family, resilience and the healing power of music.",
-          "date": "2026-12-13",
-          "poster": "https://images.justwatch.com/poster/357688315/s332/this-symphony-may-contain-hope-2026.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=THIS%20SYMPHONY%20MAY%20CONTAIN%20HOPE.%20Trailer"
-        },
-        {
-          "title": "Guido Magic",
-          "media": "film",
-          "genres": [
-            "Komödie"
-          ],
-          "overview": "",
-          "date": "2026-12-14",
-          "poster": null,
-          "trailer": "https://www.youtube.com/results?search_query=Guido%20Magic%20Trailer"
-        },
-        {
-          "title": "The Needler",
-          "media": "film",
-          "genres": [
-            "Animation",
-            "Krimi",
-            "Thriller"
-          ],
-          "overview": "A private detective investigates a series of robberies and discovers more than he bargained for.",
-          "date": "2026-12-14",
-          "poster": "https://images.justwatch.com/poster/358209702/s332/the-needler.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=The%20Needler%20Trailer"
+          "overview": "A basketball coach in legal trouble is forced to do community service by coaching a basketball team made up of young neurodivergent people at a parish in the province of Bologna.",
+          "date": "2026-12-15",
+          "poster": "https://images.justwatch.com/poster/358148074/s332/campioni.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Campioni%20Trailer"
         },
         {
           "title": "Jesus Saves the Prologue",
@@ -205,6 +144,75 @@
           "date": "2026-12-15",
           "poster": null,
           "trailer": "https://www.youtube.com/results?search_query=Jesus%20Saves%20the%20Prologue%20Trailer"
+        },
+        {
+          "title": "Blue Ambrosia",
+          "media": "film",
+          "genres": [
+            "Drama",
+            "Fantasy"
+          ],
+          "overview": "A cinematic dream-poem in which a woman explores a liminal dream-like landscape in a subconscious state. Various motifs are encountered - there are bees, a tree, a white raven, and a unicorn present.",
+          "date": "2026-12-17",
+          "poster": "https://images.justwatch.com/poster/359052244/s332/blue-ambrosia.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Blue%20Ambrosia%20Trailer"
+        },
+        {
+          "title": "Untitled Time Travel Project - Part One",
+          "media": "film",
+          "genres": [
+            "Komödie",
+            "Sci-Fi"
+          ],
+          "overview": "After a masked killer murders them, friends Zach and Evan, now ghosts, build a time machine in an attempt to stop their deaths from ever happening.",
+          "date": "2026-12-18",
+          "poster": "https://images.justwatch.com/poster/355693857/s332/untitled-time-travel-project.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Untitled%20Time%20Travel%20Project%20-%20Part%20One%20Trailer"
+        },
+        {
+          "title": "Found You",
+          "media": "film",
+          "genres": [
+            "Thriller"
+          ],
+          "overview": "After accidentally killing her abusive husband and hiding his body, a woman starts a fragile new romance, only for her past to come back to haunt her.",
+          "date": "2026-12-18",
+          "poster": null,
+          "trailer": "https://www.youtube.com/results?search_query=Found%20You%20Trailer"
+        },
+        {
+          "title": "Romantic Homicide? The D4VD Case",
+          "media": "film",
+          "genres": [
+            "Dokumentation"
+          ],
+          "overview": "A documentary examines the investigation into the death of 14-year-old Celeste Rivas Hernandez after her remains are discovered in a Tesla connected to music star D4vd.",
+          "date": "2026-12-18",
+          "poster": null,
+          "trailer": "https://www.youtube.com/results?search_query=Romantic%20Homicide%3F%20The%20D4VD%20Case%20Trailer"
+        },
+        {
+          "title": "The Alice Paradox",
+          "media": "film",
+          "genres": [
+            "Thriller",
+            "Sci-Fi"
+          ],
+          "overview": "Brilliant physicist Alice travels through a wormhole into an alternate past, encountering different versions of herself and lab partner Bob in a collectivist Cold War world, forcing her to confront life choices and questions of identity.",
+          "date": "2026-12-18",
+          "poster": null,
+          "trailer": "https://www.youtube.com/results?search_query=The%20Alice%20Paradox%20Trailer"
+        },
+        {
+          "title": "Christmas Wrapped in Love",
+          "media": "film",
+          "genres": [
+            "Romantik"
+          ],
+          "overview": "Natasha Lloyd has built a unique business helping clients locate thoughtful, one-of-a-kind gifts for the people they love. When overworked surgeon Ryan Bartlett finds himself tasked with purchasing meaningful Christmas gifts for his entire family, he hires Natasha for help. To uncover the perfect presents, Natasha agrees to pose as Ryan’s girlfriend and spend the holiday season getting to know his family. What begins as a professional arrangement soon becomes something much more as Natasha discovers the true meaning of family, belonging, and love at Christmas.",
+          "date": "2026-12-19",
+          "poster": "https://images.justwatch.com/poster/359022366/s332/christmas-wrapped-in-love.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Christmas%20Wrapped%20in%20Love%20Trailer"
         }
       ]
     }
