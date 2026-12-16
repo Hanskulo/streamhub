@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-14T00:49",
-  "week": "2026-12-14",
+  "generated_at": "2026-12-16T04:17",
+  "week": "2026-12-16",
   "by_provider": {
-    "netflix": [],
-    "amazon-prime-video": [
+    "netflix": [
       {
-        "title": "Alan Carr's Great Big Bucket List",
-        "media": "sorozat",
+        "title": "Nate Bargatze: Ügyes vagy, Nathan",
+        "media": "film",
         "genres": [
-          "Reality"
+          "Vígjáték"
         ],
-        "overview": "This series sees Alan and some of his comic friends embark on an international mission to road-test classic 'bucket list' experiences, determining which of them are truly 'try before you die' — and which should never be spoken of again…",
-        "date": "2026-11-27",
-        "poster": "https://images.justwatch.com/poster/357154286/s332/alan-carrs-great-big-bucket-list.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Alan%20Carr%27s%20Great%20Big%20Bucket%20List%20el%C5%91zetes"
+        "overview": "Nate Bargatze fanyar humorral és pókerarccal veszi célba a túlbuzgó parkolóradarokat, a házastársi séták etikettjét és az elszabadult családi csoportos csevegést.",
+        "date": "2026-11-24",
+        "poster": "https://images.justwatch.com/poster/356938960/s332/nate-bargatze-good-for-nathan.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Nate%20Bargatze%3A%20%C3%9Cgyes%20vagy%2C%20Nathan%20el%C5%91zetes"
       }
     ],
+    "amazon-prime-video": [],
     "apple-tv": [
       {
-        "title": "Timberlake",
+        "title": "TIMBERLAKE",
         "media": "sorozat",
         "genres": [
           "Dokumentum"
@@ -26,7 +26,7 @@
         "overview": "A páratlan siker és a nyilvánosság figyelmének 30 éve után Justin Timberlake végignéz az életén, szembesül a drámákkal, szenzációkkal és azzal, milyen ára van, ha soha nem lassít.",
         "date": "2026-12-10",
         "poster": "https://images.justwatch.com/poster/358230452/s332/timberlake.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Timberlake%20el%C5%91zetes"
+        "trailer": "https://www.youtube.com/results?search_query=TIMBERLAKE%20el%C5%91zetes"
       },
       {
         "title": "Fraggle Rock: Ünnepi ajándék",
@@ -68,6 +68,19 @@
         "date": "2026-12-04",
         "poster": "https://images.justwatch.com/poster/357269006/s332/egy-ropi-naploja-karacsony-lepjunk-le.jpg",
         "trailer": "https://www.youtube.com/results?search_query=Egy%20ropi%20napl%C3%B3ja%3A%20Kar%C3%A1csony%20-%20L%C3%A9pj%C3%BCnk%20le%21%20el%C5%91zetes"
+      },
+      {
+        "title": "Bécsi játék",
+        "media": "sorozat",
+        "genres": [
+          "Vígjáték",
+          "Dráma",
+          "Történelmi"
+        ],
+        "overview": "1814. Napóleon Elba szigetén vesztegel, miközben királyok, hercegek, miniszterek, udvarhölgyek, szeretők, kémek, kalandorok, feltalálók, művészek és prostituáltak érkeznek Bécsbe, ahol Európa jövőjéről döntenek. Intrikákat szőnek, kémkednek, zsarolnak, fenyegetnek, csalnak, táncolnak, isznak, lakomáznak, reménykednek, szeretnek, gyűlölnek és ölnek. Elkezdődik a szerencse, a szerelem és a hatalom nagy játszmája a bécsi kongresszus kulisszái mögött.",
+        "date": "2026-11-18",
+        "poster": "https://images.justwatch.com/poster/356358071/s332/vienna-game.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=B%C3%A9csi%20j%C3%A1t%C3%A9k%20el%C5%91zetes"
       }
     ],
     "apple-tv-store": [
@@ -127,7 +140,20 @@
     "hbo-max": [],
     "mubi": [],
     "bloodstream": [],
-    "kableone": [],
+    "kableone": [
+      {
+        "title": "Chakkven",
+        "media": "film",
+        "genres": [
+          "Dráma",
+          "Romantikus"
+        ],
+        "overview": "Set between Punjab and Canada, Chakkven follows brothers Sukha and Jassa, whose strong bond faces challenges when Jassa's wife moves abroad. Amid student struggles, long distance separation, and growing rumors.",
+        "date": "2026-11-20",
+        "poster": "https://images.justwatch.com/poster/357331762/s332/chakkven.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Chakkven%20el%C5%91zetes"
+      }
+    ],
     "artiflix": [],
     "artify": [],
     "lionsgate-amazon-channel": [],
