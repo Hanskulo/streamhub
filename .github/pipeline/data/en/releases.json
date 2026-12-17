@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T04:17",
-  "week": "2026-12-16",
+  "generated_at": "2026-12-17T15:47",
+  "week": "2026-12-17",
   "by_provider": {
     "netflix": [
       {
@@ -15,7 +15,19 @@
         "trailer": "https://www.youtube.com/results?search_query=Nate%20Bargatze%3A%20Good%20for%20Nathan%20trailer"
       }
     ],
-    "amazon-prime-video": [],
+    "amazon-prime-video": [
+      {
+        "title": "Alan Carr's Great Big Bucket List",
+        "media": "sorozat",
+        "genres": [
+          "Reality"
+        ],
+        "overview": "This series sees Alan and some of his comic friends embark on an international mission to road-test classic 'bucket list' experiences, determining which of them are truly 'try before you die' — and which should never be spoken of again…",
+        "date": "2026-11-27",
+        "poster": "https://images.justwatch.com/poster/357154286/s332/alan-carrs-great-big-bucket-list.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Alan%20Carr%27s%20Great%20Big%20Bucket%20List%20trailer"
+      }
+    ],
     "apple-tv": [
       {
         "title": "TIMBERLAKE",
@@ -32,7 +44,6 @@
         "title": "Fraggle Rock: A Holiday Gift",
         "media": "film",
         "genres": [
-          "Comedy",
           "Family",
           "Music"
         ],
