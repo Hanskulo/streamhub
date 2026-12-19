@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T15:46",
-  "week": "2026-12-17",
+  "generated_at": "2026-12-19T14:57",
+  "week": "2026-12-19",
   "by_provider": {
     "netflix": [
       {
@@ -44,8 +44,8 @@
         "title": "Fraggle Rock: Ünnepi ajándék",
         "media": "film",
         "genres": [
-          "Családi",
-          "Zene"
+          "Vígjáték",
+          "Családi"
         ],
         "overview": "Fraggle Rockban ünnepi időszak van, és Wembley alig várja, hogy az „Áhítat Kapitány” szerepében vidámságot teremtsen. Amikor azonban az ünnepi hangulat kezd elhalványulni, Wembley elindul, hogy kiderítse, mi is teszi igazán különlegessé ezt az időszakot.",
         "date": "2026-12-03",
@@ -79,19 +79,6 @@
         "date": "2026-12-04",
         "poster": "https://images.justwatch.com/poster/357269006/s332/egy-ropi-naploja-karacsony-lepjunk-le.jpg",
         "trailer": "https://www.youtube.com/results?search_query=Egy%20ropi%20napl%C3%B3ja%3A%20Kar%C3%A1csony%20-%20L%C3%A9pj%C3%BCnk%20le%21%20el%C5%91zetes"
-      },
-      {
-        "title": "Bécsi játék",
-        "media": "sorozat",
-        "genres": [
-          "Vígjáték",
-          "Dráma",
-          "Történelmi"
-        ],
-        "overview": "1814. Napóleon Elba szigetén vesztegel, miközben királyok, hercegek, miniszterek, udvarhölgyek, szeretők, kémek, kalandorok, feltalálók, művészek és prostituáltak érkeznek Bécsbe, ahol Európa jövőjéről döntenek. Intrikákat szőnek, kémkednek, zsarolnak, fenyegetnek, csalnak, táncolnak, isznak, lakomáznak, reménykednek, szeretnek, gyűlölnek és ölnek. Elkezdődik a szerencse, a szerelem és a hatalom nagy játszmája a bécsi kongresszus kulisszái mögött.",
-        "date": "2026-11-18",
-        "poster": "https://images.justwatch.com/poster/356358071/s332/vienna-game.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=B%C3%A9csi%20j%C3%A1t%C3%A9k%20el%C5%91zetes"
       }
     ],
     "apple-tv-store": [
@@ -135,19 +122,7 @@
       }
     ],
     "crunchyroll": [],
-    "hayu": [
-      {
-        "title": "Small Town Trouble: Texas",
-        "media": "sorozat",
-        "genres": [
-          "Reality"
-        ],
-        "overview": "In Boerne, Texas, social insiders navigate conservative small-town values, forbidden attractions, messy friendships and shocking secrets, where appearances are everything, temptation runs high and the truth is rarely as it seems.",
-        "date": "2026-11-18",
-        "poster": null,
-        "trailer": "https://www.youtube.com/results?search_query=Small%20Town%20Trouble%3A%20Texas%20el%C5%91zetes"
-      }
-    ],
+    "hayu": [],
     "hbo-max": [],
     "mubi": [],
     "bloodstream": [],
@@ -169,19 +144,7 @@
     "artify": [],
     "lionsgate-amazon-channel": [],
     "crunchyroll-amazon-channel": [],
-    "hayu-amazon-channel": [
-      {
-        "title": "Small Town Trouble: Texas",
-        "media": "sorozat",
-        "genres": [
-          "Reality"
-        ],
-        "overview": "In Boerne, Texas, social insiders navigate conservative small-town values, forbidden attractions, messy friendships and shocking secrets, where appearances are everything, temptation runs high and the truth is rarely as it seems.",
-        "date": "2026-11-18",
-        "poster": null,
-        "trailer": "https://www.youtube.com/results?search_query=Small%20Town%20Trouble%3A%20Texas%20el%C5%91zetes"
-      }
-    ],
+    "hayu-amazon-channel": [],
     "mubi-amazon-channel": []
   }
 }

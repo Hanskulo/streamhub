@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T15:47",
-  "week": "2026-12-17",
+  "generated_at": "2026-12-19T14:58",
+  "week": "2026-12-19",
   "by_provider": {
     "netflix": [
       {
@@ -44,8 +44,8 @@
         "title": "Fraggle Rock: A Holiday Gift",
         "media": "film",
         "genres": [
-          "Family",
-          "Music"
+          "Comedy",
+          "Family"
         ],
         "overview": "It's the holiday season in Fraggle Rock, and Wembley can't wait to spread cheer as the Spirit Captain. But when the festive spirit starts fading, Wembley sets out to discover what truly makes the season special.",
         "date": "2026-12-03",
@@ -79,19 +79,6 @@
         "date": "2026-12-04",
         "poster": "https://images.justwatch.com/poster/357269006/s332/egy-ropi-naploja-karacsony-lepjunk-le.jpg",
         "trailer": "https://www.youtube.com/results?search_query=Diary%20of%20a%20Wimpy%20Kid%20Christmas%3A%20The%20Getaway%20trailer"
-      },
-      {
-        "title": "Vienna Game",
-        "media": "sorozat",
-        "genres": [
-          "Comedy",
-          "Drama",
-          "History"
-        ],
-        "overview": "While Napoleon Bonaparte is exiled on Elba, kings and crown princes, ministers and spies, noblewomen and mistresses, adventurers, inventors, artists, and concubines gather in Vienna to celebrate and negotiate. Here, the fate of Europe is decided on the dance floor and in the boudoir.",
-        "date": "2026-11-18",
-        "poster": "https://images.justwatch.com/poster/356358071/s332/vienna-game.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Vienna%20Game%20trailer"
       }
     ],
     "apple-tv-store": [
@@ -135,19 +122,7 @@
       }
     ],
     "crunchyroll": [],
-    "hayu": [
-      {
-        "title": "Small Town Trouble: Texas",
-        "media": "sorozat",
-        "genres": [
-          "Reality"
-        ],
-        "overview": "In Boerne, Texas, social insiders navigate conservative small-town values, forbidden attractions, messy friendships and shocking secrets, where appearances are everything, temptation runs high and the truth is rarely as it seems.",
-        "date": "2026-11-18",
-        "poster": null,
-        "trailer": "https://www.youtube.com/results?search_query=Small%20Town%20Trouble%3A%20Texas%20trailer"
-      }
-    ],
+    "hayu": [],
     "hbo-max": [],
     "mubi": [],
     "bloodstream": [],
@@ -169,19 +144,7 @@
     "artify": [],
     "lionsgate-amazon-channel": [],
     "crunchyroll-amazon-channel": [],
-    "hayu-amazon-channel": [
-      {
-        "title": "Small Town Trouble: Texas",
-        "media": "sorozat",
-        "genres": [
-          "Reality"
-        ],
-        "overview": "In Boerne, Texas, social insiders navigate conservative small-town values, forbidden attractions, messy friendships and shocking secrets, where appearances are everything, temptation runs high and the truth is rarely as it seems.",
-        "date": "2026-11-18",
-        "poster": null,
-        "trailer": "https://www.youtube.com/results?search_query=Small%20Town%20Trouble%3A%20Texas%20trailer"
-      }
-    ],
+    "hayu-amazon-channel": [],
     "mubi-amazon-channel": []
   }
 }
