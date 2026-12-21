@@ -1,81 +1,31 @@
 {
-  "generated_at": "2026-12-15T06:32",
-  "window": "2026-12-15 .. 2026-12-30",
+  "generated_at": "2026-12-21T18:53",
+  "window": "2026-12-21 .. 2027-01-05",
   "days": 15,
   "regions": {
     "europe": {
       "items": [
         {
-          "title": "The Champs",
-          "media": "film",
-          "genres": [
-            "Vígjáték",
-            "Dráma"
-          ],
-          "overview": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.",
-          "date": "2026-12-15",
-          "poster": "https://images.justwatch.com/poster/358514364/s332/the-champs.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=The%20Champs%20el%C5%91zetes"
-        },
-        {
-          "title": "A Deadly Affair: The Pamela Smart Story",
-          "media": "film",
-          "genres": [
-            "Krimi",
-            "Dokumentum"
-          ],
-          "overview": "In 1991, Gregg Smart was shot dead in the New Hampshire home he shared with his wife, Pamela. Within months, Pamela and her teenage lover, Billy Flynn, stood accused of his murder. Dubbed the most hated woman in America, Pamela became the face of a trial that held the country transfixed.",
-          "date": "2026-12-16",
-          "poster": "https://images.justwatch.com/poster/358454594/s332/a-deadly-affair-the-pamela-smart-story.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=A%20Deadly%20Affair%3A%20The%20Pamela%20Smart%20Story%20el%C5%91zetes"
-        },
-        {
-          "title": "Hillswick: Beyond the Tides",
+          "title": "Első kézből: A 2008-as Super Bowl",
           "media": "film",
           "genres": [
             "Dokumentum"
           ],
-          "overview": "The remarkable story of Jan and Pete Bevington, founders of Hillswick Wildlife Sanctuary, whose lifelong dedication to protecting Shetland's marine wildlife is captured through the rehabilitation of Otto, an orphaned otter, in what became Jan's final rescue.",
-          "date": "2026-12-16",
+          "overview": "A dokumentumfilm a Super Bowl történetének egyik legnagyobb meglepetését idézi fel: a New York Giants 2008-as, váratlan győzelmét a veretlen New England Patriots ellen. A film a mérkőzés kulisszái mögé kalauzol, és a játékosok, valamint az edzők személyes visszaemlékezésein keresztül mutatja be a történelmi összecsapás feszültségét, fordulatait és emlékezetes pillanatait, köztük a legendás helmet catchet. Az Untold sorozat új epizódja a sporttörténelem egyik legnagyobb bravúrjának emberi és szakmai hátterét tárja fel.",
+          "date": "2026-12-21",
+          "poster": "https://images.justwatch.com/poster/359593328/s332/untold-one-giant-upset.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Els%C5%91%20k%C3%A9zb%C5%91l%3A%20A%202008-as%20Super%20Bowl%20el%C5%91zetes"
+        },
+        {
+          "title": "O du fröhliche - Deutschland singt!",
+          "media": "film",
+          "genres": [
+            "Zene"
+          ],
+          "overview": "",
+          "date": "2026-12-23",
           "poster": null,
-          "trailer": "https://www.youtube.com/results?search_query=Hillswick%3A%20Beyond%20the%20Tides%20el%C5%91zetes"
-        },
-        {
-          "title": "ONE LAST ADVENTURE - AKT 1",
-          "media": "film",
-          "genres": [
-            "Akció",
-            "Dokumentum",
-            "Fantasy"
-          ],
-          "overview": "In ONE LAST ADVENTURE, a group of teenagers suddenly finds themselves confronted with inexplicable phenomena. After returning from a trip together, they unexpectedly find themselves back in their familiar surroundings—yet nothing is as it used to be. Reality appears to be split into various parallel dimensions and timelines, revealing strange mysteries and life-altering changes.",
-          "date": "2026-12-18",
-          "poster": "https://images.justwatch.com/poster/355453539/s332/one-last-adventure-akt-1.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=ONE%20LAST%20ADVENTURE%20-%20AKT%201%20el%C5%91zetes"
-        },
-        {
-          "title": "Untold: One Giant Upset",
-          "media": "film",
-          "genres": [
-            "Dokumentum"
-          ],
-          "overview": "Follows the greatest upset in Super Bowl history: the New York Giants' 2008 championship win over the undefeated New England Patriots. Well, undefeated no longer.",
-          "date": "2026-12-21",
-          "poster": "https://images.justwatch.com/poster/358310244/s332/untold-one-giant-upset.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Untold%3A%20One%20Giant%20Upset%20el%C5%91zetes"
-        },
-        {
-          "title": "Angry Birds 3: A Film",
-          "media": "film",
-          "genres": [
-            "Akció",
-            "Animáció",
-            "Vígjáték"
-          ],
-          "overview": "Egy igen mérges madár élete legnagyobb kihívásával néz szembe. Miközben megpróbálja túlélni az apaságot, egyúttal a világot is megmenti!.",
-          "date": "2026-12-21",
-          "poster": "https://images.justwatch.com/poster/346734150/s332/the-angry-birds-movie-3.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Angry%20Birds%203%3A%20A%20Film%20el%C5%91zetes"
+          "trailer": "https://www.youtube.com/results?search_query=O%20du%20fr%C3%B6hliche%20-%20Deutschland%20singt%21%20el%C5%91zetes"
         },
         {
           "title": "Roma Elastica",
@@ -91,128 +41,169 @@
           "trailer": "https://www.youtube.com/results?search_query=Roma%20Elastica%20el%C5%91zetes"
         },
         {
-          "title": "O du fröhliche - Deutschland singt!",
+          "title": "King",
           "media": "film",
           "genres": [
-            "Zene"
+            "Akció",
+            "Krimi",
+            "Dráma"
+          ],
+          "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+          "date": "2026-12-24",
+          "poster": "https://images.justwatch.com/poster/359569365/s332/king-2026.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=King%20el%C5%91zetes"
+        },
+        {
+          "title": "Hamburg. In bunt. Eine Stadt in Farbfilmen 1935 -1965",
+          "media": "film",
+          "genres": [
+            "Dokumentum"
+          ],
+          "overview": "Ein Kompilationsfilm, der auf über 50 Filmquellen zurückgreift, um die Geschichte der Hansestadt Hamburg von 1935 bis Mitte der 1960er Jahre zu erzählen. Der Film zeigt ausschließlich restauriertes Originalfarbmaterial. Dieses Filmmaterial bietet eine authentische Zeitreise in die Jahre der NS-Diktatur, die Kriegs- und Nachkriegszeit, die Anfänge des Wirtschaftswunders der 1950er Jahre und ein Jahrzehnt, das dank harter Arbeit „Wohlstand für alle“ versprach — auch für die Hamburger.",
+          "date": "2026-12-25",
+          "poster": "https://images.justwatch.com/poster/359253781/s332/hamburg-in-bunt-eine-stadt-in-farbfilmen-1935-1965.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Hamburg.%20In%20bunt.%20Eine%20Stadt%20in%20Farbfilmen%201935%20-1965%20el%C5%91zetes"
+        },
+        {
+          "title": "The Collector's Code",
+          "media": "film",
+          "genres": [
+            "Dokumentum"
+          ],
+          "overview": "Get a glimpse into the world of collecting. From comic books to sneakers and beyond. Various collectors give insight into the \"Craze\" That is collecting. take a dive into the dedication and sometimes obsessive nature of these varied collectors. Various ages are represented and various genres of collecting are represented. This documentary gives and authentic viewpoint as the producers are collectors themselves.",
+          "date": "2026-12-26",
+          "poster": "https://images.justwatch.com/poster/340861624/s332/the-collectors-code.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=The%20Collector%27s%20Code%20el%C5%91zetes"
+        },
+        {
+          "title": "Der Tag, an dem ich Kevin Costner verliess",
+          "media": "film",
+          "genres": [
+            "Dráma"
           ],
           "overview": "",
-          "date": "2026-12-23",
+          "date": "2027-01-01",
           "poster": null,
-          "trailer": "https://www.youtube.com/results?search_query=O%20du%20fr%C3%B6hliche%20-%20Deutschland%20singt%21%20el%C5%91zetes"
+          "trailer": "https://www.youtube.com/results?search_query=Der%20Tag%2C%20an%20dem%20ich%20Kevin%20Costner%20verliess%20el%C5%91zetes"
+        },
+        {
+          "title": "The Unicorn That Said No",
+          "media": "film",
+          "genres": [
+            "Animáció",
+            "Családi"
+          ],
+          "overview": "In the Forest of Hearts, a little, sweepity, swoopity, swappity, sweet unicorn is born. But even though everyone is very lilacly-loving to it and constantly feeds it with sweet lucky clover, the little critter does not behave unicorn-like at all. It just keeps saying no, so soon its family just calls it uNOcorn. One day, the uNOcorn breaks out of its cotton candy world and sets off to NOWHERE. On the way, he unexpectedly meets a raccoon that refuses to listen (HUHcoon), a watchdog that doesn‘t seem to care about anything (SOWHATchdog), and princess that always talks back (PrinceYES). The four of them make a pretty good team. Because even being stubborn is much more fun together.",
+          "date": "2027-01-01",
+          "poster": "https://images.justwatch.com/poster/346624480/s332/das-neinhorn-2027.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=The%20Unicorn%20That%20Said%20No%20el%C5%91zetes"
         }
       ]
     },
     "hungary": {
       "items": [
         {
-          "title": "Bosszúállók: Doctor Doom ébredése",
+          "title": "Első kézből: A 2008-as Super Bowl",
           "media": "film",
           "genres": [
-            "Akció",
-            "Thriller",
-            "Sci-Fi"
+            "Dokumentum"
           ],
-          "overview": "A szuperhősök ismét összefognak, hogy megmentsék a világot egy soha korábban nem látott fenyegetéssel szemben. A film főgonosza, Doktor Doom a MCU korábbi hősét alakító Robert Downey Jr..  (Gergo Horvath)R3",
-          "date": "2026-12-15",
-          "poster": "https://images.justwatch.com/poster/347465683/s332/avengers-the-kang-dynasty.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Bossz%C3%BA%C3%A1ll%C3%B3k%3A%20Doctor%20Doom%20%C3%A9bred%C3%A9se%20el%C5%91zetes"
+          "overview": "A dokumentumfilm a Super Bowl történetének egyik legnagyobb meglepetését idézi fel: a New York Giants 2008-as, váratlan győzelmét a veretlen New England Patriots ellen. A film a mérkőzés kulisszái mögé kalauzol, és a játékosok, valamint az edzők személyes visszaemlékezésein keresztül mutatja be a történelmi összecsapás feszültségét, fordulatait és emlékezetes pillanatait, köztük a legendás helmet catchet. Az Untold sorozat új epizódja a sporttörténelem egyik legnagyobb bravúrjának emberi és szakmai hátterét tárja fel.",
+          "date": "2026-12-21",
+          "poster": "https://images.justwatch.com/poster/359593328/s332/elso-kezbol-a-2008-as-super-bowl.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Els%C5%91%20k%C3%A9zb%C5%91l%3A%20A%202008-as%20Super%20Bowl%20el%C5%91zetes"
         }
       ]
     },
     "usa": {
       "items": [
         {
-          "title": "Igazi bajnokok",
+          "title": "Just Hold on (The World's Fastest Snowboarder)",
           "media": "film",
           "genres": [
-            "Vígjáték",
-            "Sport"
+            "Dokumentum"
           ],
-          "overview": "A basketball coach in legal trouble is forced to do community service by coaching a basketball team made up of young neurodivergent people at a parish in the province of Bologna.",
-          "date": "2026-12-15",
-          "poster": "https://images.justwatch.com/poster/358148074/s332/campioni.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Igazi%20bajnokok%20el%C5%91zetes"
+          "overview": "Just Hold On follows Jamie Barrow's extraordinary five-year mission to break the world snowboard speed record. Told he would never snowboard again after a career-ending spinal injury, Jamie assembles a fearless team and heads to a perilous frozen lake in Norway — surviving two of the fastest crashes in snowboard history before finally hitting 211kph to claim the Guinness World Record.",
+          "date": "2026-12-29",
+          "poster": null,
+          "trailer": "https://www.youtube.com/results?search_query=Just%20Hold%20on%20%28The%20World%27s%20Fastest%20Snowboarder%29%20el%C5%91zetes"
         },
         {
-          "title": "Jesus Saves the Prologue",
+          "title": "The Viral Killer",
+          "media": "film",
+          "genres": [
+            "Horror"
+          ],
+          "overview": "In a world chasing likes and validation, a killer uses a live-streaming app to broadcast his murders — letting viewers choose how the victims die.",
+          "date": "2026-12-31",
+          "poster": "https://images.justwatch.com/poster/356134820/s332/the-viral-killer.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=The%20Viral%20Killer%20el%C5%91zetes"
+        },
+        {
+          "title": "Gon Learn Today",
+          "media": "film",
+          "genres": [
+            "Vígjáték"
+          ],
+          "overview": "",
+          "date": "2027-01-01",
+          "poster": "https://images.justwatch.com/poster/338878191/s332/gon-learn-today.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Gon%20Learn%20Today%20el%C5%91zetes"
+        },
+        {
+          "title": "Wed the Dark",
+          "media": "film",
+          "genres": [
+            "Horror"
+          ],
+          "overview": "After the death of her fiancée, a young woman retreats to a remote Montana fire lookout to grieve, but when reciting their vows summons the ghost of her beloved, she must learn to let go of the past before being drawn so deeply into its shadow that she's unable to return.",
+          "date": "2027-01-01",
+          "poster": null,
+          "trailer": "https://www.youtube.com/results?search_query=Wed%20the%20Dark%20el%C5%91zetes"
+        },
+        {
+          "title": "Keith Haring and the Mystery Mural",
+          "media": "film",
+          "genres": [],
+          "overview": "",
+          "date": "2027-01-01",
+          "poster": null,
+          "trailer": "https://www.youtube.com/results?search_query=Keith%20Haring%20and%20the%20Mystery%20Mural%20el%C5%91zetes"
+        },
+        {
+          "title": "Milky",
           "media": "film",
           "genres": [
             "Dráma"
           ],
           "overview": "",
-          "date": "2026-12-15",
-          "poster": null,
-          "trailer": "https://www.youtube.com/results?search_query=Jesus%20Saves%20the%20Prologue%20el%C5%91zetes"
+          "date": "2027-01-01",
+          "poster": "https://images.justwatch.com/poster/358282635/s332/milky.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Milky%20el%C5%91zetes"
         },
         {
-          "title": "Blue Ambrosia",
+          "title": "Asareeri",
           "media": "film",
           "genres": [
-            "Dráma",
-            "Fantasy"
-          ],
-          "overview": "A cinematic dream-poem in which a woman explores a liminal dream-like landscape in a subconscious state. Various motifs are encountered - there are bees, a tree, a white raven, and a unicorn present.",
-          "date": "2026-12-17",
-          "poster": "https://images.justwatch.com/poster/359052244/s332/blue-ambrosia.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Blue%20Ambrosia%20el%C5%91zetes"
-        },
-        {
-          "title": "Untitled Time Travel Project - Part One",
-          "media": "film",
-          "genres": [
-            "Vígjáték",
-            "Sci-Fi"
-          ],
-          "overview": "After a masked killer murders them, friends Zach and Evan, now ghosts, build a time machine in an attempt to stop their deaths from ever happening.",
-          "date": "2026-12-18",
-          "poster": "https://images.justwatch.com/poster/355693857/s332/untitled-time-travel-project.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Untitled%20Time%20Travel%20Project%20-%20Part%20One%20el%C5%91zetes"
-        },
-        {
-          "title": "Found You",
-          "media": "film",
-          "genres": [
+            "Akció",
+            "Krimi",
             "Thriller"
           ],
-          "overview": "After accidentally killing her abusive husband and hiding his body, a woman starts a fragile new romance, only for her past to come back to haunt her.",
-          "date": "2026-12-18",
-          "poster": null,
-          "trailer": "https://www.youtube.com/results?search_query=Found%20You%20el%C5%91zetes"
+          "overview": "Raja Manickyam, a man with violent tendencies, experiences a severe mental breakdown that leads him to undergo shock treatment as he struggles with his eccentric behavior.",
+          "date": "2027-01-01",
+          "poster": "https://images.justwatch.com/poster/359054289/s332/asareeri.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Asareeri%20el%C5%91zetes"
         },
         {
-          "title": "Romantic Homicide? The D4VD Case",
+          "title": "The Return of the Bling: Starring the Eye of Sauron!",
           "media": "film",
           "genres": [
-            "Dokumentum"
+            "Vígjáték"
           ],
-          "overview": "A documentary examines the investigation into the death of 14-year-old Celeste Rivas Hernandez after her remains are discovered in a Tesla connected to music star D4vd.",
-          "date": "2026-12-18",
-          "poster": null,
-          "trailer": "https://www.youtube.com/results?search_query=Romantic%20Homicide%3F%20The%20D4VD%20Case%20el%C5%91zetes"
-        },
-        {
-          "title": "The Alice Paradox",
-          "media": "film",
-          "genres": [
-            "Thriller",
-            "Sci-Fi"
-          ],
-          "overview": "Brilliant physicist Alice travels through a wormhole into an alternate past, encountering different versions of herself and lab partner Bob in a collectivist Cold War world, forcing her to confront life choices and questions of identity.",
-          "date": "2026-12-18",
-          "poster": null,
-          "trailer": "https://www.youtube.com/results?search_query=The%20Alice%20Paradox%20el%C5%91zetes"
-        },
-        {
-          "title": "Christmas Wrapped in Love",
-          "media": "film",
-          "genres": [
-            "Romantikus"
-          ],
-          "overview": "Natasha Lloyd has built a unique business helping clients locate thoughtful, one-of-a-kind gifts for the people they love. When overworked surgeon Ryan Bartlett finds himself tasked with purchasing meaningful Christmas gifts for his entire family, he hires Natasha for help. To uncover the perfect presents, Natasha agrees to pose as Ryan’s girlfriend and spend the holiday season getting to know his family. What begins as a professional arrangement soon becomes something much more as Natasha discovers the true meaning of family, belonging, and love at Christmas.",
-          "date": "2026-12-19",
-          "poster": "https://images.justwatch.com/poster/359022366/s332/christmas-wrapped-in-love.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Christmas%20Wrapped%20in%20Love%20el%C5%91zetes"
+          "overview": "Para Mt. Doom Studios requests the help of The Eye of Sauron to make as much money as possible with film sequels.",
+          "date": "2027-01-01",
+          "poster": "https://images.justwatch.com/poster/355242783/s332/the-return-of-the-bling-starring-the-eye-of-sauron.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=The%20Return%20of%20the%20Bling%3A%20Starring%20the%20Eye%20of%20Sauron%21%20el%C5%91zetes"
         }
       ]
     }
