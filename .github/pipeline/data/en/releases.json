@@ -1,33 +1,9 @@
 {
-  "generated_at": "2026-12-19T14:58",
-  "week": "2026-12-19",
+  "generated_at": "2026-12-21T18:54",
+  "week": "2026-12-21",
   "by_provider": {
-    "netflix": [
-      {
-        "title": "Nate Bargatze: Good for Nathan",
-        "media": "film",
-        "genres": [
-          "Comedy"
-        ],
-        "overview": "Nate Bargatze takes the stage in Fort Worth, Texas to provide self-effacing, good clean, non controversial humor in his Tennessee style.",
-        "date": "2026-11-24",
-        "poster": "https://images.justwatch.com/poster/356938960/s332/nate-bargatze-good-for-nathan.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Nate%20Bargatze%3A%20Good%20for%20Nathan%20trailer"
-      }
-    ],
-    "amazon-prime-video": [
-      {
-        "title": "Alan Carr's Great Big Bucket List",
-        "media": "sorozat",
-        "genres": [
-          "Reality"
-        ],
-        "overview": "This series sees Alan and some of his comic friends embark on an international mission to road-test classic 'bucket list' experiences, determining which of them are truly 'try before you die' — and which should never be spoken of again…",
-        "date": "2026-11-27",
-        "poster": "https://images.justwatch.com/poster/357154286/s332/alan-carrs-great-big-bucket-list.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Alan%20Carr%27s%20Great%20Big%20Bucket%20List%20trailer"
-      }
-    ],
+    "netflix": [],
+    "amazon-prime-video": [],
     "apple-tv": [
       {
         "title": "TIMBERLAKE",
@@ -51,19 +27,6 @@
         "date": "2026-12-03",
         "poster": "https://images.justwatch.com/poster/356889312/s332/fraggle-rock-unnepi-ajandek.jpg",
         "trailer": "https://www.youtube.com/results?search_query=Fraggle%20Rock%3A%20A%20Holiday%20Gift%20trailer"
-      },
-      {
-        "title": "Way of the Warrior Kid",
-        "media": "film",
-        "genres": [
-          "Action",
-          "Comedy",
-          "Drama"
-        ],
-        "overview": "A self-doubting kid who gets bullied learns to find his inner warrior with the help of his uncle, an elite Navy SEAL, who uses his training to guide the youth over the summer.",
-        "date": "2026-11-20",
-        "poster": "https://images.justwatch.com/poster/356296095/s332/way-of-the-warrior-kid.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Way%20of%20the%20Warrior%20Kid%20trailer"
       }
     ],
     "disney-plus": [
@@ -107,39 +70,13 @@
     "cultpix": [],
     "filmbox-stream": [],
     "sun-nxt": [],
-    "skyshowtime": [
-      {
-        "title": "Savage Mountain",
-        "media": "film",
-        "genres": [
-          "Documentary",
-          "Sport"
-        ],
-        "overview": "Kristin Harila stunned the climbing community in 2023 when she set out to become the fastest person to summit the world’s 14 highest peaks.  Alongside her climbing partner, Tenjen Lama Sherpa, she achieved what many believed impossible, summiting all 14 in just 92 days and halving the record held by Nims Purja. But, what should have been her greatest triumph became a reckoning. During the final ascent, Harila was accused of stepping over a dying porter, triggering a global backlash and fierce debate about ambition, ethics and who controls the narrative. Drawing on never‑before‑seen footage from K2, Savage Mountain unpacks the story behind the controversy.",
-        "date": "2026-11-20",
-        "poster": "https://images.justwatch.com/poster/357230643/s332/savage-mountain.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Savage%20Mountain%20trailer"
-      }
-    ],
+    "skyshowtime": [],
     "crunchyroll": [],
     "hayu": [],
     "hbo-max": [],
     "mubi": [],
     "bloodstream": [],
-    "kableone": [
-      {
-        "title": "Chakkven",
-        "media": "film",
-        "genres": [
-          "Drama",
-          "Romance"
-        ],
-        "overview": "Set between Punjab and Canada, Chakkven follows brothers Sukha and Jassa, whose strong bond faces challenges when Jassa's wife moves abroad. Amid student struggles, long distance separation, and growing rumors.",
-        "date": "2026-11-20",
-        "poster": "https://images.justwatch.com/poster/357331762/s332/chakkven.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Chakkven%20trailer"
-      }
-    ],
+    "kableone": [],
     "artiflix": [],
     "artify": [],
     "lionsgate-amazon-channel": [],
