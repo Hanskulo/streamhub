@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T18:54",
-  "week": "2026-12-21",
+  "generated_at": "2026-12-23T16:34",
+  "week": "2026-12-23",
   "by_provider": {
     "netflix": [],
     "amazon-prime-video": [],
@@ -21,7 +21,8 @@
         "media": "film",
         "genres": [
           "Comedy",
-          "Family"
+          "Family",
+          "Music"
         ],
         "overview": "It's the holiday season in Fraggle Rock, and Wembley can't wait to spread cheer as the Spirit Captain. But when the festive spirit starts fading, Wembley sets out to discover what truly makes the season special.",
         "date": "2026-12-03",

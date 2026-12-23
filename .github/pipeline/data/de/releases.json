@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T18:55",
-  "week": "2026-12-21",
+  "generated_at": "2026-12-23T16:34",
+  "week": "2026-12-23",
   "by_provider": {
     "netflix": [],
     "amazon-prime-video": [],
@@ -21,7 +21,8 @@
         "media": "film",
         "genres": [
           "Komödie",
-          "Familie"
+          "Familie",
+          "Musik"
         ],
         "overview": "Feiertage in Fraggle Rock und Wembley will Festtagsfreude verbreiten. Doch als Stimmung und Vorfreude immer mehr nachlassen, muss Wembley herausfinden, was die Feiertage wirklich feiernswert macht.",
         "date": "2026-12-03",

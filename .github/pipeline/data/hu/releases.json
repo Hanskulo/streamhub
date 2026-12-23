@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T18:54",
-  "week": "2026-12-21",
+  "generated_at": "2026-12-23T16:33",
+  "week": "2026-12-23",
   "by_provider": {
     "netflix": [],
     "amazon-prime-video": [],
@@ -21,7 +21,8 @@
         "media": "film",
         "genres": [
           "Vígjáték",
-          "Családi"
+          "Családi",
+          "Zene"
         ],
         "overview": "Fraggle Rockban ünnepi időszak van, és Wembley alig várja, hogy az „Áhítat Kapitány” szerepében vidámságot teremtsen. Amikor azonban az ünnepi hangulat kezd elhalványulni, Wembley elindul, hogy kiderítse, mi is teszi igazán különlegessé ezt az időszakot.",
         "date": "2026-12-03",
