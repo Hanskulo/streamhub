@@ -1,8 +1,31 @@
 {
-  "generated_at": "2026-12-23T16:34",
-  "week": "2026-12-23",
+  "generated_at": "2026-12-25T16:31",
+  "week": "2026-12-25",
   "by_provider": {
-    "netflix": [],
+    "netflix": [
+      {
+        "title": "Untold: One Giant Upset",
+        "media": "film",
+        "genres": [
+          "Dokumentation"
+        ],
+        "overview": "The story of the greatest upset in Super Bowl history as the New York Giants defeated the undefeated New England Patriots in Super Bowl XLII.",
+        "date": "2026-12-21",
+        "poster": "https://images.justwatch.com/poster/359593328/s332/elso-kezbol-a-2008-as-super-bowl.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Untold%3A%20One%20Giant%20Upset%20Trailer"
+      },
+      {
+        "title": "Schrecklichen Glückwunsch",
+        "media": "film",
+        "genres": [
+          "Komödie"
+        ],
+        "overview": "Ein Ehemann versucht, seine Ehe zu retten, indem er für seine Frau eine besondere Geburtstagsfeier ausrichtet. Doch was als perfekter Abend beginnt, versinkt bald im Chaos: Das Auftauchen eines Mediums zerstört die festliche Stimmung, und die Gäste verstricken sich in ihren tiefsten Lügen in einem Haus, das ein Eigenleben zu führen scheint.",
+        "date": "2026-12-18",
+        "poster": "https://images.justwatch.com/poster/359617418/s332/crappy-birthday-to-you.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Schrecklichen%20Gl%C3%BCckwunsch%20Trailer"
+      }
+    ],
     "amazon-prime-video": [],
     "apple-tv": [
       {

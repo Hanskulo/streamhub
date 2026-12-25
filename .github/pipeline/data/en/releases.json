@@ -1,8 +1,31 @@
 {
-  "generated_at": "2026-12-23T16:34",
-  "week": "2026-12-23",
+  "generated_at": "2026-12-25T16:31",
+  "week": "2026-12-25",
   "by_provider": {
-    "netflix": [],
+    "netflix": [
+      {
+        "title": "Untold: One Giant Upset",
+        "media": "film",
+        "genres": [
+          "Documentary"
+        ],
+        "overview": "The story of the greatest upset in Super Bowl history as the New York Giants defeated the undefeated New England Patriots in Super Bowl XLII.",
+        "date": "2026-12-21",
+        "poster": "https://images.justwatch.com/poster/359593328/s332/elso-kezbol-a-2008-as-super-bowl.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Untold%3A%20One%20Giant%20Upset%20trailer"
+      },
+      {
+        "title": "Crappy Birthday to You",
+        "media": "film",
+        "genres": [
+          "Comedy"
+        ],
+        "overview": "Amid marital turmoil and a canceled birthday celebration, a couple faces unexpected guests, including a medium, who force everyone's secrets out.",
+        "date": "2026-12-18",
+        "poster": "https://images.justwatch.com/poster/359617420/s332/crappy-birthday-to-you.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Crappy%20Birthday%20to%20You%20trailer"
+      }
+    ],
     "amazon-prime-video": [],
     "apple-tv": [
       {
