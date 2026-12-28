@@ -1,80 +1,10 @@
 {
-  "generated_at": "2026-12-21T18:53",
-  "window": "2026-12-21 .. 2027-01-05",
+  "generated_at": "2026-12-28T19:58",
+  "window": "2026-12-28 .. 2027-01-12",
   "days": 15,
   "regions": {
     "europe": {
       "items": [
-        {
-          "title": "Első kézből: A 2008-as Super Bowl",
-          "media": "film",
-          "genres": [
-            "Dokumentum"
-          ],
-          "overview": "A dokumentumfilm a Super Bowl történetének egyik legnagyobb meglepetését idézi fel: a New York Giants 2008-as, váratlan győzelmét a veretlen New England Patriots ellen. A film a mérkőzés kulisszái mögé kalauzol, és a játékosok, valamint az edzők személyes visszaemlékezésein keresztül mutatja be a történelmi összecsapás feszültségét, fordulatait és emlékezetes pillanatait, köztük a legendás helmet catchet. Az Untold sorozat új epizódja a sporttörténelem egyik legnagyobb bravúrjának emberi és szakmai hátterét tárja fel.",
-          "date": "2026-12-21",
-          "poster": "https://images.justwatch.com/poster/359593328/s332/untold-one-giant-upset.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Els%C5%91%20k%C3%A9zb%C5%91l%3A%20A%202008-as%20Super%20Bowl%20el%C5%91zetes"
-        },
-        {
-          "title": "O du fröhliche - Deutschland singt!",
-          "media": "film",
-          "genres": [
-            "Zene"
-          ],
-          "overview": "",
-          "date": "2026-12-23",
-          "poster": null,
-          "trailer": "https://www.youtube.com/results?search_query=O%20du%20fr%C3%B6hliche%20-%20Deutschland%20singt%21%20el%C5%91zetes"
-        },
-        {
-          "title": "Roma Elastica",
-          "media": "film",
-          "genres": [
-            "Vígjáték",
-            "Dráma",
-            "Fantasy"
-          ],
-          "overview": "In 1982, an actress on the verge of collapse goes to Rome to shoot what may be her last film.",
-          "date": "2026-12-23",
-          "poster": "https://images.justwatch.com/poster/347710171/s332/roma-elastica.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Roma%20Elastica%20el%C5%91zetes"
-        },
-        {
-          "title": "King",
-          "media": "film",
-          "genres": [
-            "Akció",
-            "Krimi",
-            "Dráma"
-          ],
-          "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-          "date": "2026-12-24",
-          "poster": "https://images.justwatch.com/poster/359569365/s332/king-2026.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=King%20el%C5%91zetes"
-        },
-        {
-          "title": "Hamburg. In bunt. Eine Stadt in Farbfilmen 1935 -1965",
-          "media": "film",
-          "genres": [
-            "Dokumentum"
-          ],
-          "overview": "Ein Kompilationsfilm, der auf über 50 Filmquellen zurückgreift, um die Geschichte der Hansestadt Hamburg von 1935 bis Mitte der 1960er Jahre zu erzählen. Der Film zeigt ausschließlich restauriertes Originalfarbmaterial. Dieses Filmmaterial bietet eine authentische Zeitreise in die Jahre der NS-Diktatur, die Kriegs- und Nachkriegszeit, die Anfänge des Wirtschaftswunders der 1950er Jahre und ein Jahrzehnt, das dank harter Arbeit „Wohlstand für alle“ versprach — auch für die Hamburger.",
-          "date": "2026-12-25",
-          "poster": "https://images.justwatch.com/poster/359253781/s332/hamburg-in-bunt-eine-stadt-in-farbfilmen-1935-1965.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Hamburg.%20In%20bunt.%20Eine%20Stadt%20in%20Farbfilmen%201935%20-1965%20el%C5%91zetes"
-        },
-        {
-          "title": "The Collector's Code",
-          "media": "film",
-          "genres": [
-            "Dokumentum"
-          ],
-          "overview": "Get a glimpse into the world of collecting. From comic books to sneakers and beyond. Various collectors give insight into the \"Craze\" That is collecting. take a dive into the dedication and sometimes obsessive nature of these varied collectors. Various ages are represented and various genres of collecting are represented. This documentary gives and authentic viewpoint as the producers are collectors themselves.",
-          "date": "2026-12-26",
-          "poster": "https://images.justwatch.com/poster/340861624/s332/the-collectors-code.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=The%20Collector%27s%20Code%20el%C5%91zetes"
-        },
         {
           "title": "Der Tag, an dem ich Kevin Costner verliess",
           "media": "film",
@@ -91,53 +21,102 @@
           "media": "film",
           "genres": [
             "Animáció",
+            "Fantasy",
             "Családi"
           ],
           "overview": "In the Forest of Hearts, a little, sweepity, swoopity, swappity, sweet unicorn is born. But even though everyone is very lilacly-loving to it and constantly feeds it with sweet lucky clover, the little critter does not behave unicorn-like at all. It just keeps saying no, so soon its family just calls it uNOcorn. One day, the uNOcorn breaks out of its cotton candy world and sets off to NOWHERE. On the way, he unexpectedly meets a raccoon that refuses to listen (HUHcoon), a watchdog that doesn‘t seem to care about anything (SOWHATchdog), and princess that always talks back (PrinceYES). The four of them make a pretty good team. Because even being stubborn is much more fun together.",
           "date": "2027-01-01",
           "poster": "https://images.justwatch.com/poster/346624480/s332/das-neinhorn-2027.jpg",
           "trailer": "https://www.youtube.com/results?search_query=The%20Unicorn%20That%20Said%20No%20el%C5%91zetes"
+        },
+        {
+          "title": "Asareeri",
+          "media": "film",
+          "genres": [
+            "Akció",
+            "Krimi",
+            "Thriller"
+          ],
+          "overview": "Raja Manickyam, a man with violent tendencies, experiences a severe mental breakdown that leads him to undergo shock treatment as he struggles with his eccentric behavior.",
+          "date": "2027-01-01",
+          "poster": "https://images.justwatch.com/poster/359054289/s332/asareeri.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Asareeri%20el%C5%91zetes"
+        },
+        {
+          "title": "Ungewollt - Amerika, Europa und die illegale Migration",
+          "media": "film",
+          "genres": [
+            "Dokumentum"
+          ],
+          "overview": "",
+          "date": "2027-01-01",
+          "poster": null,
+          "trailer": "https://www.youtube.com/results?search_query=Ungewollt%20-%20Amerika%2C%20Europa%20und%20die%20illegale%20Migration%20el%C5%91zetes"
+        },
+        {
+          "title": "Dar-e-Nijaat: The Movie",
+          "media": "film",
+          "genres": [],
+          "overview": "Nach einem schmerzhaften Verrat durch ihren Kindheitsfreund Zamil ändert sich Zaryabs Leben, als sie Abu Bakar kennenlernt. Während die verborgenen Wunden und Geheimnisse der Familie ans Licht kommen, werden Liebe, Treue und Glaube auf die Probe gestellt. Die Geschichte findet ihren Abschluss in einer besonderen filmischen Inszenierung.",
+          "date": "2027-01-01",
+          "poster": null,
+          "trailer": "https://www.youtube.com/results?search_query=Dar-e-Nijaat%3A%20The%20Movie%20el%C5%91zetes"
+        },
+        {
+          "title": "Kazim: Yarim Kalan",
+          "media": "film",
+          "genres": [
+            "Dráma",
+            "Zene"
+          ],
+          "overview": "",
+          "date": "2027-01-01",
+          "poster": "https://images.justwatch.com/poster/359593591/s332/kazim-yarim-kalan.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Kazim%3A%20Yarim%20Kalan%20el%C5%91zetes"
+        },
+        {
+          "title": "Возвращение домой",
+          "media": "film",
+          "genres": [
+            "Dráma",
+            "Thriller",
+            "Romantikus"
+          ],
+          "overview": "A young American couple, Mark and Olivia, are expecting their first child. Before that, they want to make their dream of a trip to Europe come true. They book private accommodations through an Internet portal and embark on their 4-weeks-journey. On their arrival in Germany Elisabeth picks them up at the airport. She is the daughter of the landlady of Mark and Olivias first accommodation, a tiny house, located at a beautiful lake, in the hometown of Olivia's great-grandparents. They learn that the 82-years old landlady is in the hospital and dying. Elisabeth drives Mark and Olivia to the house. And then the two young people spend their first night in Germany. A night in which Mark gets to know the owner in a special way. The next morning, it is strangely quiet over the house by the lake. And no one will know so quickly what happened a few hours ago.",
+          "date": "2027-01-01",
+          "poster": "https://images.justwatch.com/poster/141653574/s332/Frieda-Coming-Home.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=%D0%92%D0%BE%D0%B7%D0%B2%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B4%D0%BE%D0%BC%D0%BE%D0%B9%20el%C5%91zetes"
+        },
+        {
+          "title": "Untitled Michael Sequel",
+          "media": "film",
+          "genres": [
+            "Dráma",
+            "Történelmi",
+            "Zene"
+          ],
+          "overview": "Sequel to the 2026 film Michael, following the later years of the international superstar Michael Jackson.",
+          "date": "2027-01-01",
+          "poster": "https://images.justwatch.com/poster/342810181/s332/untitled-michael-sequel.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=Untitled%20Michael%20Sequel%20el%C5%91zetes"
         }
       ]
     },
     "hungary": {
-      "items": [
-        {
-          "title": "Első kézből: A 2008-as Super Bowl",
-          "media": "film",
-          "genres": [
-            "Dokumentum"
-          ],
-          "overview": "A dokumentumfilm a Super Bowl történetének egyik legnagyobb meglepetését idézi fel: a New York Giants 2008-as, váratlan győzelmét a veretlen New England Patriots ellen. A film a mérkőzés kulisszái mögé kalauzol, és a játékosok, valamint az edzők személyes visszaemlékezésein keresztül mutatja be a történelmi összecsapás feszültségét, fordulatait és emlékezetes pillanatait, köztük a legendás helmet catchet. Az Untold sorozat új epizódja a sporttörténelem egyik legnagyobb bravúrjának emberi és szakmai hátterét tárja fel.",
-          "date": "2026-12-21",
-          "poster": "https://images.justwatch.com/poster/359593328/s332/elso-kezbol-a-2008-as-super-bowl.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=Els%C5%91%20k%C3%A9zb%C5%91l%3A%20A%202008-as%20Super%20Bowl%20el%C5%91zetes"
-        }
-      ]
+      "items": []
     },
     "usa": {
       "items": [
         {
-          "title": "Just Hold on (The World's Fastest Snowboarder)",
-          "media": "film",
-          "genres": [
-            "Dokumentum"
-          ],
-          "overview": "Just Hold On follows Jamie Barrow's extraordinary five-year mission to break the world snowboard speed record. Told he would never snowboard again after a career-ending spinal injury, Jamie assembles a fearless team and heads to a perilous frozen lake in Norway — surviving two of the fastest crashes in snowboard history before finally hitting 211kph to claim the Guinness World Record.",
-          "date": "2026-12-29",
-          "poster": null,
-          "trailer": "https://www.youtube.com/results?search_query=Just%20Hold%20on%20%28The%20World%27s%20Fastest%20Snowboarder%29%20el%C5%91zetes"
-        },
-        {
-          "title": "The Viral Killer",
+          "title": "Wed the Dark",
           "media": "film",
           "genres": [
             "Horror"
           ],
-          "overview": "In a world chasing likes and validation, a killer uses a live-streaming app to broadcast his murders — letting viewers choose how the victims die.",
-          "date": "2026-12-31",
-          "poster": "https://images.justwatch.com/poster/356134820/s332/the-viral-killer.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=The%20Viral%20Killer%20el%C5%91zetes"
+          "overview": "After the death of her fiancée, a young woman retreats to a remote Montana fire lookout to grieve, but when reciting their vows summons the ghost of her beloved, she must learn to let go of the past before being drawn so deeply into its shadow that she's unable to return.",
+          "date": "2027-01-01",
+          "poster": null,
+          "trailer": "https://www.youtube.com/results?search_query=Wed%20the%20Dark%20el%C5%91zetes"
         },
         {
           "title": "Gon Learn Today",
@@ -151,17 +130,6 @@
           "trailer": "https://www.youtube.com/results?search_query=Gon%20Learn%20Today%20el%C5%91zetes"
         },
         {
-          "title": "Wed the Dark",
-          "media": "film",
-          "genres": [
-            "Horror"
-          ],
-          "overview": "After the death of her fiancée, a young woman retreats to a remote Montana fire lookout to grieve, but when reciting their vows summons the ghost of her beloved, she must learn to let go of the past before being drawn so deeply into its shadow that she's unable to return.",
-          "date": "2027-01-01",
-          "poster": null,
-          "trailer": "https://www.youtube.com/results?search_query=Wed%20the%20Dark%20el%C5%91zetes"
-        },
-        {
           "title": "Keith Haring and the Mystery Mural",
           "media": "film",
           "genres": [],
@@ -169,6 +137,17 @@
           "date": "2027-01-01",
           "poster": null,
           "trailer": "https://www.youtube.com/results?search_query=Keith%20Haring%20and%20the%20Mystery%20Mural%20el%C5%91zetes"
+        },
+        {
+          "title": "VISA - Vintara Saradaga",
+          "media": "film",
+          "genres": [
+            "Romantikus"
+          ],
+          "overview": "",
+          "date": "2027-01-01",
+          "poster": "https://images.justwatch.com/poster/348728714/s332/visa-vintara-saradaga-2027.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=VISA%20-%20Vintara%20Saradaga%20el%C5%91zetes"
         },
         {
           "title": "Milky",
@@ -195,15 +174,24 @@
           "trailer": "https://www.youtube.com/results?search_query=Asareeri%20el%C5%91zetes"
         },
         {
-          "title": "The Return of the Bling: Starring the Eye of Sauron!",
+          "title": "2 Toxic AF",
           "media": "film",
           "genres": [
-            "Vígjáték"
+            "Dráma"
           ],
-          "overview": "Para Mt. Doom Studios requests the help of The Eye of Sauron to make as much money as possible with film sequels.",
+          "overview": "",
           "date": "2027-01-01",
-          "poster": "https://images.justwatch.com/poster/355242783/s332/the-return-of-the-bling-starring-the-eye-of-sauron.jpg",
-          "trailer": "https://www.youtube.com/results?search_query=The%20Return%20of%20the%20Bling%3A%20Starring%20the%20Eye%20of%20Sauron%21%20el%C5%91zetes"
+          "poster": null,
+          "trailer": "https://www.youtube.com/results?search_query=2%20Toxic%20AF%20el%C5%91zetes"
+        },
+        {
+          "title": "There Are Plenty More Fish in the Sea",
+          "media": "film",
+          "genres": [],
+          "overview": "A stick figure woman can draw anything her heart desires, but she is lonesome nonetheless.",
+          "date": "2027-01-01",
+          "poster": "https://images.justwatch.com/poster/355130959/s332/there-are-plenty-more-fish-in-the-sea.jpg",
+          "trailer": "https://www.youtube.com/results?search_query=There%20Are%20Plenty%20More%20Fish%20in%20the%20Sea%20el%C5%91zetes"
         }
       ]
     }
