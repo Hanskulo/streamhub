@@ -1,31 +1,8 @@
 {
-  "generated_at": "2026-12-27T16:06",
-  "week": "2026-12-27",
+  "generated_at": "2026-12-29T17:12",
+  "week": "2026-12-29",
   "by_provider": {
-    "netflix": [
-      {
-        "title": "Untold: One Giant Upset",
-        "media": "film",
-        "genres": [
-          "Documentary"
-        ],
-        "overview": "The story of the greatest upset in Super Bowl history as the New York Giants defeated the undefeated New England Patriots in Super Bowl XLII.",
-        "date": "2026-12-21",
-        "poster": "https://images.justwatch.com/poster/359593328/s332/elso-kezbol-a-2008-as-super-bowl.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Untold%3A%20One%20Giant%20Upset%20trailer"
-      },
-      {
-        "title": "Crappy Birthday to You",
-        "media": "film",
-        "genres": [
-          "Comedy"
-        ],
-        "overview": "Amid marital turmoil and a canceled birthday celebration, a couple faces unexpected guests, including a medium, who force everyone's secrets out.",
-        "date": "2026-12-18",
-        "poster": "https://images.justwatch.com/poster/359617420/s332/crappy-birthday-to-you.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=Crappy%20Birthday%20to%20You%20trailer"
-      }
-    ],
+    "netflix": [],
     "amazon-prime-video": [],
     "apple-tv": [
       {
@@ -69,6 +46,15 @@
       }
     ],
     "apple-tv-store": [
+      {
+        "title": "The Sasqualogist",
+        "media": "film",
+        "genres": [],
+        "overview": "In the Colorado Rockies, a researcher and his young protégé track a Sasquatch, uncovering the emotional depth of their adventure and the influence of fatherhood.",
+        "date": "2026-12-22",
+        "poster": "https://images.justwatch.com/poster/316879966/s332/the-sasqualogist.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=The%20Sasqualogist%20trailer"
+      },
       {
         "title": "Into the Unknown",
         "media": "film",
