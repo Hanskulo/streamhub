@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T17:12",
-  "week": "2026-12-29",
+  "generated_at": "2026-12-31T17:09",
+  "week": "2026-12-31",
   "by_provider": {
     "netflix": [],
     "amazon-prime-video": [],
@@ -47,15 +47,6 @@
     ],
     "apple-tv-store": [
       {
-        "title": "The Sasqualogist",
-        "media": "film",
-        "genres": [],
-        "overview": "In the Colorado Rockies, a researcher and his young protégé track a Sasquatch, uncovering the emotional depth of their adventure and the influence of fatherhood.",
-        "date": "2026-12-22",
-        "poster": "https://images.justwatch.com/poster/316879966/s332/the-sasqualogist.jpg",
-        "trailer": "https://www.youtube.com/results?search_query=The%20Sasqualogist%20Trailer"
-      },
-      {
         "title": "Into the Unknown",
         "media": "film",
         "genres": [
@@ -90,7 +81,34 @@
     "artiflix": [],
     "artify": [],
     "lionsgate-amazon-channel": [],
-    "crunchyroll-amazon-channel": [],
+    "crunchyroll-amazon-channel": [
+      {
+        "title": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+        "media": "sorozat",
+        "genres": [
+          "Action",
+          "Animation",
+          "Sci-Fi"
+        ],
+        "overview": "Minoru Kidos Leben findet ein abruptes Ende, woraufhin er als Elf Rhys wiedergeboren wird. Fest entschlossen, das tausendjährige Leben nicht zu vergeuden, bricht er zu einer Reise voller Heldentaten, Zufallsbegegnungen, Abschiede und einem Wiedersehen auf. Rhys meistert dabei allerlei Magie und legt den Grundstein dafür, zu einer lebenden Legende zu werden.",
+        "date": "2027-01-07",
+        "poster": "https://images.justwatch.com/poster/358086213/s332/the-reincarnated-elf-left-on-a-journey-to-master-his-magic-and-with-his-extra-lifespan-became-a-living-legend.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=The%20Reincarnated%20Elf%20Left%20on%20a%20Journey%20to%20Master%20His%20Magic%20and%20With%20His%20Extra%20Lifespan%20Became%20a%20Living%20Legend%20Trailer"
+      },
+      {
+        "title": "The Fledgling Demon Lord's Starter Shop",
+        "media": "sorozat",
+        "genres": [
+          "Action",
+          "Animation",
+          "Komödie"
+        ],
+        "overview": "Zehn Jahre nach dem Sieg des Helden über den Dämonenkönig herrscht Ruhe im früher lebhaften Anfangsdorf. Ein Händler namens Dorfbewohner hält den Starter-Laden seines verstorbenen Vaters mit Nebenjobs über Wasser. Eines Tages taucht ein seltsames Mädchen mit goldenen Augen vor ihm auf und läutet ein aufregendes neues Kapitel in seinem sonst sehr gewöhnlichen Leben ein!",
+        "date": "2027-01-04",
+        "poster": "https://images.justwatch.com/poster/355335752/s332/the-fledgling-demon-lords-starter-shop.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=The%20Fledgling%20Demon%20Lord%27s%20Starter%20Shop%20Trailer"
+      }
+    ],
     "hayu-amazon-channel": [],
     "mubi-amazon-channel": []
   }
