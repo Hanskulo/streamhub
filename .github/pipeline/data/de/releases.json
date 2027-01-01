@@ -1,8 +1,58 @@
 {
-  "generated_at": "2026-12-31T17:09",
-  "week": "2026-12-31",
+  "generated_at": "2027-01-01T17:20",
+  "week": "2027-01-01",
   "by_provider": {
-    "netflix": [],
+    "netflix": [
+      {
+        "title": "Cómo perderlo todo",
+        "media": "sorozat",
+        "genres": [
+          "Komödie",
+          "Drama"
+        ],
+        "overview": "Professor Pizarros Facebook-Beitrag zur Unterstützung seiner schwangeren Tochter wird ihm zum Verhängnis: Er wird gecancelt und in das Leben anderer hineingezogen.",
+        "date": "2027-01-01",
+        "poster": "https://images.justwatch.com/poster/359356334/s332/como-perderlo-todo.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=C%C3%B3mo%20perderlo%20todo%20Trailer"
+      },
+      {
+        "title": "The Twin",
+        "media": "sorozat",
+        "genres": [
+          "Krimi",
+          "Drama",
+          "Thriller"
+        ],
+        "overview": "In ihrer lieblosen Ehe mit Adam droht Nicola zu ersticken. Doch ihr Leben nimmt eine dramatische Wendung, als Adams lange verschollener Zwillingsbruder Lee wieder auftaucht und ihre gemeinsame, verstrickte Liebesgeschichte die Gegenwart zu zerstören droht.  Ein folgenschwerer Unfall zwingt Nicola, ihre Kinder zu schützen, und im Laufe einer Woche rücken sie und Lee immer enger zusammen, während sie versuchen, ein Netz aus Geheimnissen und Lügen aufrechtzuerhalten. Obwohl sie ihre Gefühle füreinander nicht ignorieren können, wissen beide, dass ihre Zeit begrenzt ist.",
+        "date": "2027-01-01",
+        "poster": "https://images.justwatch.com/poster/359518058/s332/the-twin.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=The%20Twin%20Trailer"
+      },
+      {
+        "title": "Mark Rober's SCHOOLED!",
+        "media": "sorozat",
+        "genres": [
+          "Action",
+          "Familie",
+          "Reality"
+        ],
+        "overview": "Mark Rober lädt junge Genies in die ultimative Schule des kreativen Denkens und Erfindens ein, wo sie um Geld fürs Studium und eine Ausbildung bei CrunchLabs wetteifern.",
+        "date": "2027-01-01",
+        "poster": "https://images.justwatch.com/poster/358563849/s332/mark-robers-schooled.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Mark%20Rober%27s%20SCHOOLED%21%20Trailer"
+      },
+      {
+        "title": "Untold: One Giant Upset",
+        "media": "film",
+        "genres": [
+          "Dokumentation"
+        ],
+        "overview": "The story of the greatest upset in Super Bowl history as the New York Giants defeated the undefeated New England Patriots in Super Bowl XLII.",
+        "date": "2026-12-21",
+        "poster": "https://images.justwatch.com/poster/359593328/s332/elso-kezbol-a-2008-as-super-bowl.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Untold%3A%20One%20Giant%20Upset%20Trailer"
+      }
+    ],
     "amazon-prime-video": [],
     "apple-tv": [
       {

@@ -1,8 +1,58 @@
 {
-  "generated_at": "2026-12-31T17:08",
-  "week": "2026-12-31",
+  "generated_at": "2027-01-01T17:19",
+  "week": "2027-01-01",
   "by_provider": {
-    "netflix": [],
+    "netflix": [
+      {
+        "title": "Hogyan veszítsünk el mindent",
+        "media": "sorozat",
+        "genres": [
+          "Vígjáték",
+          "Dráma"
+        ],
+        "overview": "A várandós lányát támogató Facebook-posztja után Pizarro professzort ellehetetlenítik, majd belekeveredik mások szenvedélyes viszonyaiba.",
+        "date": "2027-01-01",
+        "poster": "https://images.justwatch.com/poster/359356334/s332/como-perderlo-todo.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Hogyan%20vesz%C3%ADts%C3%BCnk%20el%20mindent%20el%C5%91zetes"
+      },
+      {
+        "title": "Az ikertestvér",
+        "media": "sorozat",
+        "genres": [
+          "Krimi",
+          "Dráma",
+          "Thriller"
+        ],
+        "overview": "Suffocating in her marriage, Nicola's life changes when her husband's twin Lee returns, reigniting a past romance. A fateful accident leads to a week of secrecy and passion as they struggle with their feelings.",
+        "date": "2027-01-01",
+        "poster": "https://images.justwatch.com/poster/359518058/s332/the-twin.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Az%20ikertestv%C3%A9r%20el%C5%91zetes"
+      },
+      {
+        "title": "Mark Rober: Feltalálók iskolája",
+        "media": "sorozat",
+        "genres": [
+          "Akció",
+          "Családi",
+          "Reality"
+        ],
+        "overview": "Mark Rober welcomes bright young minds to the ultimate school of imagination and invention to compete for college money and a CrunchLabs apprenticeship.",
+        "date": "2027-01-01",
+        "poster": "https://images.justwatch.com/poster/358563849/s332/mark-robers-schooled.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Mark%20Rober%3A%20Feltal%C3%A1l%C3%B3k%20iskol%C3%A1ja%20el%C5%91zetes"
+      },
+      {
+        "title": "Első kézből: A 2008-as Super Bowl",
+        "media": "film",
+        "genres": [
+          "Dokumentum"
+        ],
+        "overview": "A dokumentumfilm a Super Bowl történetének egyik legnagyobb meglepetését idézi fel: a New York Giants 2008-as, váratlan győzelmét a veretlen New England Patriots ellen. A film a mérkőzés kulisszái mögé kalauzol, és a játékosok, valamint az edzők személyes visszaemlékezésein keresztül mutatja be a történelmi összecsapás feszültségét, fordulatait és emlékezetes pillanatait, köztük a legendás helmet catchet. Az Untold sorozat új epizódja a sporttörténelem egyik legnagyobb bravúrjának emberi és szakmai hátterét tárja fel.",
+        "date": "2026-12-21",
+        "poster": "https://images.justwatch.com/poster/359593328/s332/elso-kezbol-a-2008-as-super-bowl.jpg",
+        "trailer": "https://www.youtube.com/results?search_query=Els%C5%91%20k%C3%A9zb%C5%91l%3A%20A%202008-as%20Super%20Bowl%20el%C5%91zetes"
+      }
+    ],
     "amazon-prime-video": [],
     "apple-tv": [
       {
